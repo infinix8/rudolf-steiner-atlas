@@ -526,6 +526,97 @@
       "explanation": "Steiner distinguishes those underlying forces from the manifest material body. In this account the higher work concerns the basis of bodily organization.",
       "label": "Spirit-Man · Atma",
       "route": "human-evolution.html"
+    },
+    {
+      "id": "larynx",
+      "type": "organ",
+      "aliases": [
+        "Voice box",
+        "Vocal organization"
+      ],
+      "dimension": "human",
+      "overview": "GA 218 discusses the larynx together with the lungs in a symbolic account of preparation before birth.",
+      "explanation": "GA 231 places the addition of their spiritual germs on the return through Mars. GA 218 describes the individual working on their connection in the region of Taurus. The two passages describe distinct activities.",
+      "label": "Larynx"
+    },
+    {
+      "id": "lungs",
+      "type": "organ",
+      "aliases": [
+        "Breathing",
+        "Respiratory organization"
+      ],
+      "dimension": "human",
+      "overview": "The lungs appear alongside the larynx in two different accounts of spiritual preparation for earthly embodiment.",
+      "explanation": "GA 218 concerns the connection of the lungs to the larynx. GA 231 describes both spiritual germs on the Mars return. The Atlas organ guide gives the wider scope of the lungs in Steiner’s work.",
+      "label": "Lungs",
+      "route": "organ-detail.html?organ=organ-lungs&layer=overview"
+    },
+    {
+      "id": "taurus",
+      "type": "zodiacal_sign",
+      "aliases": [
+        "Bull",
+        "Zodiacal field"
+      ],
+      "dimension": "cosmos",
+      "overview": "In GA 218, Steiner sets the cooperative work on the future larynx–lungs connection in the Taurus region.",
+      "explanation": "The same symbolic account pictures the movement of Mars as expressing how the individual previously used speech. The lecture assigns different roles to the zodiacal field and the planetary activity.",
+      "label": "Taurus"
+    },
+    {
+      "id": "cosmic-speech",
+      "type": "spiritual_activity",
+      "aliases": [
+        "Cosmic Word",
+        "Cosmic language",
+        "World Word"
+      ],
+      "dimension": "cosmos",
+      "overview": "GA 231 describes the outward Mars passage as an encounter with creative cosmic speech.",
+      "explanation": "In this lecture the individual first perceives and then participates in that speech. The return passage treats a separate formative activity using what was acquired outward.",
+      "label": "Cosmic speech"
+    },
+    {
+      "id": "moral-imagination",
+      "type": "spiritual_capacity",
+      "aliases": [
+        "Moral intuition",
+        "Moral technique",
+        "Free action",
+        "Ethical individualism"
+      ],
+      "dimension": "participation",
+      "overview": "In GA 4, moral imagination gives an ethical intuition a concrete form that can guide action in a particular situation.",
+      "explanation": "Moral technique concerns carrying out that form with knowledge of the circumstances. Steiner allows for the acts of devising and carrying out a deed to involve different people.",
+      "label": "Moral imagination"
+    },
+    {
+      "id": "speech-perception",
+      "type": "sense",
+      "aliases": [
+        "Sense of language",
+        "Word sense",
+        "Speech perception",
+        "Language perception"
+      ],
+      "dimension": "human",
+      "overview": "Steiner lists the sense of speech or language separately from hearing and the sense of thought in GA 293.",
+      "explanation": "The distinction allows the reader to examine hearing a sound, recognizing language and apprehending another person’s thought as different aspects of an encounter.",
+      "label": "Sense of speech"
+    },
+    {
+      "id": "thought-perception",
+      "type": "sense",
+      "aliases": [
+        "Thought sense",
+        "Thought perception",
+        "Sense of concept"
+      ],
+      "dimension": "human",
+      "overview": "In GA 293, the sense of thought concerns perceiving another person’s thought.",
+      "explanation": "Steiner offers gesture alongside spoken language as a possible medium. He distinguishes this kind of perception from noticing one’s own thoughts.",
+      "label": "Sense of thought"
     }
   ],
   "sources": {
@@ -624,6 +715,36 @@
       "date": "",
       "title": "Theosophy, The Nature of Human Beings",
       "url": "https://rsarchive.org/Books/GA009/English/SOL/GA009_c01.html"
+    },
+    "ga218-ix": {
+      "ga": "GA 218",
+      "date": "1922-11-19",
+      "title": "Spiritual Connections in the Makeup of the Human Organism, Lecture IX",
+      "url": "https://rsarchive.org/Lectures/GA218/English/SOL/19221119p01.html"
+    },
+    "ga228-i": {
+      "ga": "GA 228",
+      "date": "1923-07-27",
+      "title": "Planetary Spirits that Determine Destiny and Liberate Humanity I",
+      "url": "https://rsarchive.org/Lectures/GA228/English/SOL/19230727p01.html"
+    },
+    "ga4-xii": {
+      "ga": "GA 4",
+      "date": "",
+      "title": "The Philosophy of Spiritual Activity, Chapter XII",
+      "url": "https://rsarchive.org/Books/GA004/English/SOL/GA004_c12.html"
+    },
+    "ga26-freedom": {
+      "ga": "GA 26",
+      "date": "1924-11-16",
+      "title": "Michael’s Mission in the World Age of Human Freedom",
+      "url": "https://rsarchive.org/Books/GA026/English/SOL/19241116m01.html"
+    },
+    "ga293-viii": {
+      "ga": "GA 293",
+      "date": "1919-08-29",
+      "title": "General Human Studies as the Basis of Education, Lecture VIII",
+      "url": "https://rsarchive.org/Lectures/GA293/English/SOL/19190829.html"
     }
   },
   "lanes": [
@@ -829,6 +950,41 @@
       "source": "ga13-ii",
       "stage": "GA 13 Chapter II §25 · an explicit grouping",
       "limitation": "The names of grouped entries carry the qualifications in §25."
+    },
+    {
+      "id": "speech-taurus",
+      "source": "ga218-ix",
+      "label": "Taurus, Mars and previous speech",
+      "stage": "Formation of a future embodiment",
+      "limitation": "In §20 Steiner introduces the description as symbolic. Questions about the health or function of speech organs belong to anatomy and physiology."
+    },
+    {
+      "id": "speech-planets",
+      "source": "ga228-i",
+      "label": "Mars, Venus and solar mediation",
+      "stage": "Planetary cooperation in GA 228",
+      "limitation": "The lecture personifies planetary activities. Its speech account concerns formative influences and a qualified freedom in language."
+    },
+    {
+      "id": "speech-agency",
+      "source": "ga4-xii",
+      "label": "Intuition, imagination and technique",
+      "stage": "Freedom in human action",
+      "limitation": "The chapter supplies a philosophical account of action. Its application to a particular conversation is an Atlas study example."
+    },
+    {
+      "id": "speech-embodiment",
+      "source": "ga26-freedom",
+      "label": "Free activity and the bodily members",
+      "stage": "Michael and human freedom",
+      "limitation": "The text leaves open how the communication of free activity relates to the absence of an effect on bodily organization."
+    },
+    {
+      "id": "speech-reception",
+      "source": "ga293-viii",
+      "label": "Hearing, language and thought",
+      "stage": "Perceiving another person",
+      "limitation": "The distinctions belong to Steiner’s educational account of the senses. The lecture distinguishes aspects of perception without guaranteeing that a listener understands a speaker."
     }
   ],
   "relations": [
@@ -1830,7 +1986,8 @@
       "stage": "Outward Mars",
       "concepts": [
         "mars",
-        "reincarnation"
+        "reincarnation",
+        "cosmic-speech"
       ],
       "inherited_ids": [
         "AJ05",
@@ -1953,11 +2110,14 @@
       "stage": "Return through Mars",
       "concepts": [
         "mars",
-        "reincarnation"
+        "reincarnation",
+        "larynx",
+        "lungs"
       ],
       "inherited_ids": [
         "AJ10",
-        "AJ11"
+        "AJ11",
+        "OC15"
       ],
       "grade": "D-S",
       "context": "human",
@@ -2265,6 +2425,199 @@
         "HC03",
         "HC06"
       ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R72",
+      "lane": "speech-taurus",
+      "predicate": "forms",
+      "actor": "The individual working with hierarchies in the Taurus region",
+      "recipient": "The larynx and lungs of the future embodiment",
+      "result": "In Steiner’s symbolic description, their cooperation develops the connection between the two organs.",
+      "locator": "§§20–21",
+      "stage": "Preparation before birth",
+      "concepts": [
+        "taurus",
+        "larynx",
+        "lungs",
+        "reincarnation"
+      ],
+      "inherited_ids": [
+        "SYN-38"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R73",
+      "lane": "speech-taurus",
+      "predicate": "reflects",
+      "actor": "Mars as described from the Taurus region",
+      "recipient": "The individual working on a future embodiment",
+      "result": "The individual encounters previous uses of speech reflected through the movement of Mars. Steiner describes this encounter as helping or hindering the work on the future embodiment.",
+      "locator": "§§21, 23",
+      "stage": "Preparation before birth",
+      "concepts": [
+        "mars",
+        "taurus",
+        "larynx",
+        "lungs",
+        "reincarnation"
+      ],
+      "inherited_ids": [
+        "SYN-38"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R74",
+      "lane": "speech-planets",
+      "predicate": "receives_from",
+      "actor": "Venus in Steiner’s portrayal",
+      "recipient": "Venus’s inward consideration of earthly experience",
+      "result": "Venus takes in and transforms earthly experience and considers it in light of what comes through Mars.",
+      "locator": "§§23–26",
+      "stage": "Planetary cooperation",
+      "concepts": [
+        "mars",
+        "venus"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "cosmic",
+      "tradition": "steiner",
+      "origin": "Inward earthly experience and what Mars communicates"
+    },
+    {
+      "id": "LTA-R75",
+      "lane": "speech-planets",
+      "predicate": "makes_possible",
+      "actor": "The activity of Mars and Venus, with the Sun mediating",
+      "recipient": "The human organs of speech",
+      "result": "Steiner derives formative forces for the organs of speech from this interplay.",
+      "locator": "§27",
+      "stage": "Planetary cooperation",
+      "concepts": [
+        "mars",
+        "venus",
+        "sun"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "cosmic",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R76",
+      "lane": "speech-planets",
+      "predicate": "makes_possible",
+      "actor": "Mars in the account of planetary restraint",
+      "recipient": "Human beings using language",
+      "result": "Steiner links the restraint of Mars with a measure of freedom in language.",
+      "locator": "§36",
+      "stage": "Freedom in language",
+      "concepts": [
+        "mars"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R77",
+      "lane": "speech-agency",
+      "predicate": "forms",
+      "actor": "A person drawing on a moral intuition",
+      "recipient": "A decision in a concrete situation",
+      "result": "Moral imagination gives an idea the particular form needed to act in that situation.",
+      "locator": "§§1–3",
+      "stage": "Individual decision",
+      "concepts": [
+        "moral-imagination",
+        "i"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R78",
+      "lane": "speech-agency",
+      "predicate": "makes_possible",
+      "actor": "The person carrying out a contemplated deed",
+      "recipient": "The situation the action will change",
+      "result": "Moral technique draws on knowledge of the circumstances and how they can be changed. Steiner distinguishes the people who may devise and carry out a deed.",
+      "locator": "§4",
+      "stage": "Practical execution",
+      "concepts": [
+        "moral-imagination"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R79",
+      "lane": "speech-embodiment",
+      "predicate": "mediates",
+      "actor": "The astral body as described by Steiner",
+      "recipient": "The physical and etheric bodies",
+      "result": "GA 26 describes the astral body communicating the I’s free activity to physical and etheric organization. In the same paragraph Steiner says the experience of freedom leaves those bodies unaffected.",
+      "locator": "§4",
+      "stage": "Free activity and embodiment",
+      "concepts": [
+        "i",
+        "astral",
+        "physical",
+        "etheric"
+      ],
+      "inherited_ids": [
+        "SYN-104",
+        "LT-X19"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R80",
+      "lane": "speech-reception",
+      "predicate": "perceives",
+      "actor": "The person perceiving speech",
+      "recipient": "Spoken language and audible sound",
+      "result": "Steiner counts the sense of speech and the sense of hearing separately in his classification.",
+      "locator": "§§14–15, 21",
+      "stage": "Perception in earthly life",
+      "concepts": [
+        "speech-perception"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R81",
+      "lane": "speech-reception",
+      "predicate": "perceives",
+      "actor": "The person attending to another’s expression",
+      "recipient": "Another person’s thought",
+      "result": "What is perceived is the other person’s thought. Steiner treats spoken words and gesture as possible means by which it is conveyed.",
+      "locator": "§14",
+      "stage": "Perception in earthly life",
+      "concepts": [
+        "speech-perception",
+        "thought-perception"
+      ],
+      "inherited_ids": [],
       "grade": "D-S",
       "context": "human",
       "tradition": "steiner"
@@ -2610,6 +2963,78 @@
               "spirit-man"
             ]
           ]
+        }
+      ]
+    }
+  ],
+  "processes": [
+    {
+      "id": "speech",
+      "title": "Speech and creative expression",
+      "summary": "What prepares the capacity to speak? What belongs to the person who speaks, and what belongs to the person who receives their words? Explore these questions through distinct source accounts and an everyday example.",
+      "lenses": [
+        {
+          "id": "formation",
+          "label": "The organs of speech",
+          "title": "How is the capacity prepared?",
+          "overview": "Both GA 218 and GA 231 address preparation before birth. GA 218 describes cooperative work on the connection between the larynx and lungs in Taurus. GA 231 places the addition of spiritual germs on the return through Mars.",
+          "relations": [
+            "LTA-R72",
+            "LTA-R57"
+          ]
+        },
+        {
+          "id": "cosmic-word",
+          "label": "Cosmic speech",
+          "title": "What is received on the outward passage?",
+          "overview": "In GA 231, Steiner describes an individual first encountering and then participating in cosmic speech in the Mars region. The subject here is the person’s experience between earthly lives.",
+          "relations": [
+            "LTA-R51"
+          ]
+        },
+        {
+          "id": "planetary-cooperation",
+          "label": "Mars, Venus and the Sun",
+          "title": "Which activities are brought together?",
+          "overview": "In GA 228, Steiner pictures Mars communicating what its inhabitants know and Venus attending to the inward life of Earth. He connects their interplay, with the Sun mediating, to forces that form the organs of speech.",
+          "relations": [
+            "LTA-R74",
+            "LTA-R75",
+            "LTA-R76"
+          ]
+        },
+        {
+          "id": "choosing-words",
+          "label": "Choosing what to say",
+          "title": "How does an intention become an act?",
+          "overview": "GA 4 distinguishes grasping an ethical idea, imagining a particular action, and finding how to carry it out. GA 26 raises a separate question about how an activity originating in the I is communicated through the bodily members.",
+          "relations": [
+            "LTA-R77",
+            "LTA-R78",
+            "LTA-R79"
+          ],
+          "example": "A project lead realizes that a colleague’s contribution went uncredited. The lead has to decide whether to name it during the meeting or first check privately how the colleague would like it acknowledged. The intention to give fair credit takes a specific form only as the lead considers the people and circumstances."
+        },
+        {
+          "id": "receiving-words",
+          "label": "Receiving another’s words",
+          "title": "What does the listener contribute?",
+          "overview": "Steiner’s account of the senses distinguishes hearing sound, perceiving language and apprehending another person’s thought. The listener is an active participant in the encounter.",
+          "relations": [
+            "LTA-R80",
+            "LTA-R81"
+          ],
+          "example": "A team member may hear the acknowledgement and understand the words yet take it to mean that the colleague did the whole job. The speaker can clarify the scope of the contribution, and the listener can check their understanding."
+        },
+        {
+          "id": "consequences",
+          "label": "What can carry forward?",
+          "title": "What becomes of a deed of speech?",
+          "overview": "GA 218 describes a symbolic karmic consequence of previous speech for the person who spoke. In an ordinary conversation, a listener may also respond and act. These are questions about different recipients and kinds of consequence.",
+          "relations": [
+            "LTA-R73"
+          ],
+          "question": "GA 218 addresses a future consequence for the speaker. Does the response of the listener also become a distinct formative contribution? The accounts presented here leave that question open."
         }
       ]
     }

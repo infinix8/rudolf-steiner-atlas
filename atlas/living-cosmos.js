@@ -36,7 +36,7 @@ const kindLabels = {
 };
 const livingTreeConcepts = new Set([
   ...rankGroups.flatMap(([, ids]) => ids), 'sun', 'heart', 'old-saturn', 'old-sun', 'old-moon', 'earth',
-  'moon', 'mercury', 'venus', 'mars', 'jupiter', 'saturn', 'reincarnation',
+  'moon', 'mercury', 'venus', 'mars', 'jupiter', 'saturn', 'reincarnation', 'lungs', 'cosmic-speech',
   'physical', 'etheric', 'astral', 'i', 'sentient', 'intellectual', 'consciousness', 'spirit-self', 'life-spirit', 'spirit-man',
 ]);
 const organLabels = { brain: 'B', lungs: 'Lu', heart: 'H', liver: 'Li' };

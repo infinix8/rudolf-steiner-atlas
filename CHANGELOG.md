@@ -1,3 +1,9 @@
+## 2026-11-29 — Living Tree speech and creative expression
+
+- Added six selectable perspectives on formative conditions, cosmic speech, planetary cooperation, individual choice, reception and consequences.
+- Kept GA 218, GA 228, GA 231, GA 4, GA 26 and GA 293 accounts distinct, with paragraph locators and links to their related concepts.
+- Connected the guide to the Mars and Venus dossiers and the Living Cosmos explorer.
+
 ## 2026-11-29 — Living Tree human constitution
 
 - Added four interactive outlines of human constitution from GA 9 and GA 13, with links to the original passages.

@@ -163,6 +163,31 @@ try {
   assert.match(await constitution.innerText(), /insofar as it participates in the I/);
   assert.equal(await models.locator('[aria-current="page"]').textContent(), 'GA 13 · Seven members');
 
+  await page.goto(root + '/atlas/planetary-sphere.html?sphere=venus');
+  await page.getByRole('link', {name: 'Explore speech and expression', exact: true}).click();
+  const processView = page.getByRole('region', {name: 'Creative process explorer'});
+  const perspectives = processView.getByRole('navigation', {name: 'Perspectives on speech'});
+  const processSources = processView.locator('.process-account .tree-link');
+  await processView.getByRole('heading', {name: 'Which activities are brought together?'}).waitFor();
+  assert.equal(await perspectives.getByRole('link').count(), 6);
+  assert.match(await processSources.textContent(), /GA 228/);
+  assert.match(await processView.innerText(), /with the Sun mediating/);
+  await perspectives.getByRole('link', {name: 'The organs of speech'}).click();
+  await processView.getByRole('heading', {name: 'How is the capacity prepared?'}).waitFor();
+  assert.deepEqual((await processSources.allTextContents()).map((label) => label.split(' · ')[0]), ['GA 218', 'GA 231']);
+  await processView.getByRole('link', {name: 'Larynx', exact: true}).first().click();
+  await page.getByRole('heading', {name: 'Larynx', exact: true}).waitFor();
+  assert.equal(new URL(page.url()).searchParams.get('account'), 'speech-taurus');
+  await page.locator('#tree-account').getByRole('link', {name: 'The organs of speech'}).click();
+  await processView.getByRole('heading', {name: 'How is the capacity prepared?'}).waitFor();
+  await perspectives.getByRole('link', {name: 'Choosing what to say'}).click();
+  await processView.getByRole('heading', {name: 'How does an intention become an act?'}).waitFor();
+  assert.deepEqual((await processSources.allTextContents()).map((label) => label.split(' · ')[0]), ['GA 4', 'GA 26']);
+  assert.match(await processView.innerText(), /experience of freedom leaves those bodies unaffected/);
+  await perspectives.getByRole('link', {name: 'What can carry forward?'}).click();
+  await processView.getByText('Open question', {exact: true}).click();
+  await processView.getByText(/response of the listener also become/).waitFor();
+
   const mobile = await browser.newPage({viewport: {width: 390, height: 844}, isMobile: true, hasTouch: true});
   mobile.on('pageerror', (error) => errors.push(error.message));
   await mobile.goto(root + '/atlas/living-cosmos.html?view=human&node=heart');
@@ -194,6 +219,13 @@ try {
   await mobile.getByRole('link', {name: 'GA 13 · Seven members'}).tap();
   await mobile.getByRole('heading', {name: 'The seven members in GA 13'}).waitFor();
   assert.equal(await mobile.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+  await mobile.goto(root + '/atlas/living-tree.html?process=speech&lens=receiving-words#tree-process');
+  await mobile.getByRole('heading', {name: 'What does the listener contribute?'}).waitFor();
+  assert.equal(await mobile.evaluate(() => document.activeElement.id), 'tree-process');
+  assert.equal(await mobile.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+  await mobile.getByRole('link', {name: 'Sense of thought', exact: true}).tap();
+  await mobile.locator('#tree-account').getByRole('link', {name: /GA 293/}).waitFor();
+  assert.equal(new URL(mobile.url()).searchParams.get('account'), 'speech-reception');
   assert.deepEqual(errors, []);
   console.log('Living Tree browser checks passed across desktop and mobile.');
 } finally {

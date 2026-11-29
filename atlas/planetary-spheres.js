@@ -24,6 +24,14 @@ function renderDetail(p,data){
     '<nav class="jump-nav" aria-label="Explore the three divisions">'+p.lenses.map((l,i)=>'<a href="#lens-'+(i+1)+'">0'+(i+1)+' · '+escapeHTML(l.title)+'</a>').join("")+'</nav>'+
     lens+insightCards(p,data)+relationCards(p,data)+'<section class="planet-organ-link" id="organ-bridge"><h2>Within the human being</h2><p>Loading the source-linked planetary–organ research…</p></section>'+'<aside class="source-card"><h2>Continue in the original lectures</h2><p>These are paraphrased editorial guides. Follow the primary texts for Steiner’s wording and context. The source manuscript records the open questions and confidence limits.</p><div class="source-list">'+used.map(key=>sourceLink(key,data.sources)).join("")+'</div><p><a href="../docs/PLANETARY_SPHERES_RESEARCH_V1.md">Open the research manuscript ↗</a> · <a href="planetary-spheres.html">Choose another sphere ↗</a></p><p>'+escapeHTML(data.disclaimer)+'</p></aside></div></div>';
   const dossier = document.getElementById("full-reading");
+  if (p.id === "mars" || p.id === "venus") {
+    const speech = document.createElement("p");
+    const route = document.createElement("a");
+    route.href = "living-tree.html?process=speech&lens=planetary-cooperation#tree-process";
+    route.textContent = "Explore speech and expression";
+    speech.append(route);
+    dossier.before(speech);
+  }
   dossier.append(root.querySelector(".dossier-reading"));
   const revealDossier = () => {
     const target = document.getElementById(location.hash.slice(1));

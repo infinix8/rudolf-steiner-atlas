@@ -52,6 +52,10 @@ function constitutionURL(model) {
   return '?' + new URLSearchParams({constitution: model.id}) + '#tree-constitution';
 }
 
+function processURL(process, lens) {
+  return '?' + new URLSearchParams({process: process.id, lens: lens.id}) + '#tree-process';
+}
+
 function sourceLink(source) {
   const title = [source.ga, source.date].filter(Boolean).join(' · ') || 'Published reference';
   return link(title + ' · ' + source.title, source.url, 'tree-link');
@@ -131,6 +135,14 @@ function showLane(target, lane, relations) {
     jumps.append(...itineraryLinks);
     target.append(element('h3', 'Read in the itinerary', 'tree-related'), jumps);
   }
+  const processLinks = (data.processes ?? []).flatMap((process) => process.lenses
+    .filter((lens) => lens.relations.some((id) => records.has(id)))
+    .map((lens) => link(lens.label, processURL(process, lens), 'pick')));
+  if (processLinks.length) {
+    const jumps = element('div', null, 'picks');
+    jumps.append(...processLinks);
+    target.append(element('h3', 'Explore speech and expression', 'tree-related'), jumps);
+  }
   const related = [...new Set(relations.flatMap((relation) => relation.concepts))]
     .filter((id) => id !== selectedConcept);
   if (!related.length) return;
@@ -203,6 +215,55 @@ function renderConstitution(params) {
   }
   get('tree-constitution').replaceChildren(opening, groups);
   activateView('constitution', constitutionURL(model));
+}
+
+function renderProcess(process, lens) {
+  const opening = element('header', null, 'panel process-opening');
+  opening.append(element('h2', process.title), element('p', process.summary));
+  const choices = element('nav', null, 'panel process-nav');
+  choices.setAttribute('aria-label', 'Perspectives on speech');
+  const menu = element('ul');
+  for (const item of process.lenses) {
+    const itemLink = link(item.label, processURL(process, item));
+    if (item.id === lens.id) itemLink.setAttribute('aria-current', 'page');
+    const entry = element('li');
+    entry.append(itemLink);
+    menu.append(entry);
+  }
+  choices.append(menu);
+
+  const explanation = element('article', null, 'panel process-detail');
+  explanation.append(element('h3', lens.title), element('p', lens.overview));
+  const accounts = new Map();
+  for (const id of lens.relations) {
+    const row = data.relations.find((item) => item.id === id);
+    if (!accounts.has(row.lane)) accounts.set(row.lane, []);
+    accounts.get(row.lane).push(row);
+  }
+  for (const [id, rows] of accounts) {
+    const lane = data.lanes.find((item) => item.id === id);
+    const account = element('section', null, 'tree-lane process-account');
+    const steps = element('ul', null, 'tree-steps');
+    steps.append(...rows.map(relationshipStep));
+    const jumps = element('div', null, 'picks');
+    const members = new Set(rows.flatMap((row) => row.concepts));
+    for (const key of members) jumps.append(link(concepts.get(key).label, conceptURL(key, lane.id), 'pick'));
+    account.append(element('h4', lane.label), steps, element('p', lane.limitation, 'hint'),
+      sourceLink(data.sources[lane.source]), jumps);
+    explanation.append(account);
+  }
+  if (lens.example) {
+    explanation.append(element('h4', 'Study example'), element('p', lens.example));
+  }
+  if (lens.question) {
+    const question = element('details', null, 'tree-question');
+    question.append(element('summary', 'Open question'), element('p', lens.question));
+    explanation.append(question);
+  }
+  const workspace = element('div', null, 'tree-workspace');
+  workspace.append(choices, explanation);
+  get('tree-process').replaceChildren(opening, workspace);
+  activateView('process', processURL(process, lens));
 }
 
 function renderJourneyComparison() {
@@ -373,6 +434,12 @@ async function start() {
   data = await response.json();
   concepts = new Map(data.concepts.map((concept) => [concept.id, concept]));
   const params = new URLSearchParams(location.search);
+  const process = data.processes?.find((item) => item.id === params.get('process'));
+  if (process) {
+    const lens = process.lenses.find((item) => item.id === params.get('lens')) || process.lenses[0];
+    renderProcess(process, lens);
+    return;
+  }
   if (params.has('constitution')) {
     renderConstitution(params);
     return;

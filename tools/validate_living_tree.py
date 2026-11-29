@@ -104,8 +104,34 @@ def main():
         assert len(members) == len(set(members)) and set(members) <= set(row['concepts']), f'Unsupported or repeated member in {key}'
         assert all(concepts[member]['type'] == 'human_member' for member in members), f'Incorrect member type in {key}'
 
+    processes = by_id(data['processes'])
+    speech_sources = {
+        'formation': {'ga218-ix', 'ga231-iv'},
+        'cosmic-word': {'ga231-iv'},
+        'planetary-cooperation': {'ga228-i'},
+        'choosing-words': {'ga4-xii', 'ga26-freedom'},
+        'receiving-words': {'ga293-viii'},
+        'consequences': {'ga218-ix'},
+    }
+    assert 'speech' in processes
+    lens_count = 0
+    for process in processes.values():
+        assert process['title'] and process['summary']
+        lenses = by_id(process['lenses'])
+        assert lenses
+        lens_count += len(lenses)
+        for key, lens in lenses.items():
+            records = lens['relations']
+            assert lens['label'] and lens['title'] and lens['overview']
+            assert records and len(records) == len(set(records)) and set(records) <= relations.keys(), f'Invalid records in {key}'
+        if process['id'] == 'speech':
+            assert lenses.keys() == speech_sources.keys(), 'Missing speech perspective'
+            for key, lens in lenses.items():
+                witnesses = {lanes[relations[record]['lane']]['source'] for record in lens['relations']}
+                assert witnesses == speech_sources[key], f'Unexpected speech source scope in {key}'
+
     print(f'Living Tree validated: {len(concepts)} concepts, {len(relations)} relationships, {len(lanes)} source accounts, '
-          f'{stage_count} itinerary stages, {len(outlines)} constitution outlines')
+          f'{stage_count} itinerary stages, {len(outlines)} constitution outlines, {lens_count} process perspectives')
 
 
 if __name__ == '__main__':
