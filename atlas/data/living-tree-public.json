@@ -380,6 +380,152 @@
       "explanation": "Compare the witness-specific phases and the terms used for perception and participation. The accounts can share a theme without assigning the same sequence or conditions.",
       "label": "Life between death and rebirth",
       "route": "living-cosmos.html?view=graph&node=reincarnation"
+    },
+    {
+      "id": "physical",
+      "type": "human_member",
+      "aliases": [
+        "Bodily organization"
+      ],
+      "dimension": "human",
+      "overview": "Steiner takes the physical body as the aspect accessible to the senses.",
+      "explanation": "GA 9 relates this body to the mineral world and distinguishes it from formative life. GA 13 treats the physical organization as a field of spiritual work in its account of Spirit Man.",
+      "label": "Physical body",
+      "route": "human-evolution.html"
+    },
+    {
+      "id": "etheric",
+      "type": "human_member",
+      "aliases": [
+        "Life body",
+        "Formative-force body",
+        "Etheric organization"
+      ],
+      "dimension": "human",
+      "overview": "Steiner uses life body and etheric body for the formative organization of a living being.",
+      "explanation": "GA 9 distinguishes formative life from what is borne by the material body. GA 13 connects work upon the etheric body with the formation of Life Spirit.",
+      "label": "Etheric body",
+      "route": "human-evolution.html"
+    },
+    {
+      "id": "soul-body",
+      "type": "human_member",
+      "aliases": [
+        "Sentient body",
+        "Body of sensation"
+      ],
+      "dimension": "human",
+      "overview": "GA 9 introduces the soul body as a link between bodily organization and the sentient soul.",
+      "explanation": "The nine-member account lists the soul body separately. In the seven-part presentation it is joined with the sentient soul. GA 9 also gives that combination the name astral body in its four-member outline.",
+      "label": "Soul body"
+    },
+    {
+      "id": "astral",
+      "type": "human_member",
+      "aliases": [
+        "Astral organization"
+      ],
+      "dimension": "human",
+      "overview": "GA 13 describes the astral body as one of the corporeal members in its detailed presentation.",
+      "explanation": "The same book pairs the astral body and sentient soul when deriving seven members. GA 9 uses astral body for the combination of soul body and sentient soul in its four-member outline.",
+      "label": "Astral body",
+      "route": "human-evolution.html"
+    },
+    {
+      "id": "sentient",
+      "type": "human_member",
+      "aliases": [
+        "Feeling soul",
+        "Sensation soul"
+      ],
+      "dimension": "human",
+      "overview": "GA 9 describes the sentient soul as that through which an impression is experienced inwardly.",
+      "explanation": "The account distinguishes inward sensation from the life processes associated with it and brings sensation into relation with thinking. GA 9 groups the sentient soul with the soul body in its seven-part presentation.",
+      "label": "Sentient soul",
+      "route": "human-evolution.html"
+    },
+    {
+      "id": "intellectual",
+      "type": "human_member",
+      "aliases": [
+        "Intellectual soul",
+        "Mind soul",
+        "Intellectual and feeling soul"
+      ],
+      "dimension": "human",
+      "overview": "In GA 9, thinking can begin by serving sensations, impulses, and practical needs. Steiner calls the soul member associated with this work the intellectual soul.",
+      "explanation": "GA 13 uses the name I for this member in a specific seven-member presentation, qualifying the use by reference to an I that has yet to become conscious of its spiritual nature.",
+      "label": "Intellectual or mind soul",
+      "route": "human-evolution.html"
+    },
+    {
+      "id": "consciousness",
+      "type": "human_member",
+      "aliases": [
+        "Conscious soul",
+        "Spiritual soul"
+      ],
+      "dimension": "human",
+      "overview": "GA 9 describes the consciousness soul in connection with truth and goodness that can be recognized independently of personal preference.",
+      "explanation": "GA 13 describes the I becoming inwardly apprehensible here. Both books pair the consciousness soul with Spirit-Self in their sevenfold outlines and explain the members separately in more detailed passages.",
+      "label": "Consciousness soul",
+      "route": "human-evolution.html"
+    },
+    {
+      "id": "i",
+      "type": "human_member",
+      "aliases": [
+        "Ego",
+        "I-organization",
+        "Human individuality"
+      ],
+      "dimension": "human",
+      "overview": "The I comes to expression through the soul and is active in Steiner’s account of the transformation of the human members.",
+      "explanation": "GA 13’s fourfold outline names the vehicle of the I along with the physical, etheric and astral bodies. The chapter’s account of cosmic development distinguishes this outline from the soul and spiritual members that develop through transformation.",
+      "label": "Human “I”",
+      "route": "human-evolution.html"
+    },
+    {
+      "id": "spirit-self",
+      "type": "human_member",
+      "aliases": [
+        "Spirit self",
+        "Spiritual self",
+        "Manas"
+      ],
+      "dimension": "human",
+      "overview": "GA 13 relates Spirit-Self to the conscious activity of the I upon the astral body.",
+      "explanation": "GA 9 also describes Spirit-Self as a disclosure of the spiritual world within the I. The seven-part outline groups it with the consciousness soul, while the detailed account distinguishes their roles.",
+      "label": "Spirit-Self · Manas",
+      "route": "human-evolution.html"
+    },
+    {
+      "id": "life-spirit",
+      "type": "human_member",
+      "aliases": [
+        "Life spirit",
+        "Buddhi"
+      ],
+      "dimension": "human",
+      "overview": "GA 13 relates Life Spirit to the I’s gradual work upon the etheric body.",
+      "explanation": "Steiner contrasts changes in individual impulses with the depth of more enduring transformations in a person. He uses religious and artistic experience among his explanatory examples.",
+      "label": "Life-Spirit · Buddhi",
+      "route": "human-evolution.html"
+    },
+    {
+      "id": "spirit-man",
+      "type": "human_member",
+      "aliases": [
+        "Spirit man",
+        "Spirit-human",
+        "Atma",
+        "Atman"
+      ],
+      "dimension": "human",
+      "overview": "GA 13 names Spirit Man in its account of the I’s conscious work upon the spiritual forces underlying the physical body.",
+      "explanation": "Steiner distinguishes those underlying forces from the manifest material body. In this account the higher work concerns the basis of bodily organization.",
+      "label": "Spirit-Man · Atma",
+      "route": "human-evolution.html"
     }
   ],
   "sources": {
@@ -472,6 +618,12 @@
       "date": "1923-11-17",
       "title": "Supersensible Man, Lecture III (afternoon)",
       "url": "https://rsarchive.org/Lectures/GA231/English/APC1961/19231117a01.html"
+    },
+    "ga9-i": {
+      "ga": "GA 9",
+      "date": "",
+      "title": "Theosophy, The Nature of Human Beings",
+      "url": "https://rsarchive.org/Books/GA009/English/SOL/GA009_c01.html"
     }
   },
   "lanes": [
@@ -642,6 +794,41 @@
       "source": "ga231-iv",
       "stage": "GA 231 · later return toward birth",
       "limitation": "The lecture lists Venus before Mercury in §18 and mentions them in reverse order in §21. This itinerary groups the two passages."
+    },
+    {
+      "id": "ga9-body-soul",
+      "label": "From bodily life to lived experience",
+      "source": "ga9-i",
+      "stage": "GA 9 · physical, living and inward experience",
+      "limitation": "The account belongs to Steiner’s spiritual anthropology. Its examples distinguish the conditions and the experience of sensation."
+    },
+    {
+      "id": "ga9-soul-life",
+      "label": "Sensation, thinking, and truth",
+      "source": "ga9-i",
+      "stage": "GA 9 · differentiation within the soul",
+      "limitation": "Steiner describes the soul members as interpenetrating and places the highest expression of the I in the consciousness soul."
+    },
+    {
+      "id": "ga9-constitution",
+      "label": "Nine, seven, and four in GA 9",
+      "source": "ga9-i",
+      "stage": "GA 9 §§40–42 · three presentations in one text",
+      "limitation": "The groupings read together different members for specific purposes. Explore the terms in the account from which each grouping comes."
+    },
+    {
+      "id": "ga13-foundations",
+      "label": "Four members and their transformations",
+      "source": "ga13-iv",
+      "stage": "GA 13 Chapter IV §1 · outline at the start of cosmic evolution",
+      "limitation": "This opening outline describes the four members and then relates the activity of the I to the development of soul and spiritual members."
+    },
+    {
+      "id": "ga13-seven",
+      "label": "The seven-member presentation in GA 13",
+      "source": "ga13-ii",
+      "stage": "GA 13 Chapter II §25 · an explicit grouping",
+      "limitation": "The names of grouped entries carry the qualifications in §25."
     }
   ],
   "relations": [
@@ -1230,9 +1417,15 @@
       "locator": "§20",
       "concepts": [
         "developing-humanity",
-        "earth"
+        "earth",
+        "i",
+        "astral",
+        "spirit-self"
       ],
-      "inherited_ids": [],
+      "inherited_ids": [
+        "HC01",
+        "HC04"
+      ],
       "grade": "D-S",
       "context": "human",
       "tradition": "steiner",
@@ -1812,6 +2005,269 @@
       "grade": "D-S",
       "context": "human",
       "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R60",
+      "lane": "ga9-body-soul",
+      "predicate": "forms",
+      "actor": "Etheric or life body",
+      "recipient": "The physical organization of a living being",
+      "result": "In GA 9 the etheric body is associated with formative life, expressed through the physical structure.",
+      "locator": "§§17–20",
+      "stage": "Human constitution",
+      "concepts": [
+        "physical",
+        "etheric"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R61",
+      "lane": "ga9-body-soul",
+      "predicate": "mediates",
+      "actor": "Soul body",
+      "recipient": "The sentient soul in its relation to bodily organization",
+      "result": "Steiner uses the soul body to account for how physical and etheric conditions are related to inward sensation.",
+      "locator": "§§20–23",
+      "stage": "Human constitution",
+      "concepts": [
+        "physical",
+        "etheric",
+        "soul-body",
+        "sentient"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R62",
+      "lane": "ga9-soul-life",
+      "predicate": "mediates",
+      "actor": "Thinking at work within the soul",
+      "recipient": "Sensation and impulse",
+      "result": "GA 9 describes the intellectual soul by the work of thought in relation to sensory experience and immediate needs.",
+      "locator": "§§24–25",
+      "stage": "Human constitution",
+      "concepts": [
+        "sentient",
+        "intellectual"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R63",
+      "lane": "ga9-soul-life",
+      "predicate": "recognizes",
+      "actor": "The consciousness soul",
+      "recipient": "Truth and goodness",
+      "result": "Steiner associates this soul member with recognition of truth and goodness independently of personal preference.",
+      "locator": "§§28–29",
+      "stage": "Human constitution",
+      "concepts": [
+        "intellectual",
+        "consciousness"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R64",
+      "lane": "ga9-soul-life",
+      "predicate": "mediates",
+      "actor": "The I within the soul",
+      "recipient": "Soul life and the spirit",
+      "result": "The I reaches its highest expression in the consciousness soul and permeates the soul as a whole. Steiner describes Spirit-Self as spiritual life individualized within the I.",
+      "locator": "§§31–32",
+      "stage": "Human constitution",
+      "concepts": [
+        "i",
+        "consciousness",
+        "spirit-self"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R65",
+      "lane": "ga9-constitution",
+      "predicate": "distinguishes",
+      "actor": "Steiner’s detailed presentation in GA 9",
+      "recipient": "The members of the human being",
+      "result": "The nine-member presentation gives separate entries to the soul body and sentient soul and to the consciousness soul and Spirit-Self.",
+      "locator": "§§40–41",
+      "stage": "Human constitution",
+      "concepts": [
+        "physical",
+        "etheric",
+        "soul-body",
+        "sentient",
+        "intellectual",
+        "consciousness",
+        "spirit-self",
+        "life-spirit",
+        "spirit-man"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "role_label": "Presentation"
+    },
+    {
+      "id": "LTA-R66",
+      "lane": "ga9-constitution",
+      "predicate": "groups",
+      "actor": "Steiner’s seven-part presentation in GA 9",
+      "recipient": "The nine members of the detailed presentation",
+      "result": "The soul body and sentient soul form one entry. The consciousness soul and Spirit-Self form another. The intellectual soul retains a separate place.",
+      "locator": "§40",
+      "stage": "Human constitution",
+      "concepts": [
+        "physical",
+        "etheric",
+        "soul-body",
+        "sentient",
+        "intellectual",
+        "consciousness",
+        "spirit-self",
+        "life-spirit",
+        "spirit-man"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "role_label": "Presentation"
+    },
+    {
+      "id": "LTA-R67",
+      "lane": "ga9-constitution",
+      "predicate": "groups",
+      "actor": "Steiner’s four-member outline in GA 9",
+      "recipient": "Soul body and sentient soul",
+      "result": "In this outline, astral body names the combination of the soul body and the sentient soul. The I is distinguished as a fourth member.",
+      "locator": "§42",
+      "stage": "Human constitution",
+      "concepts": [
+        "soul-body",
+        "sentient",
+        "astral",
+        "i"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "role_label": "Presentation"
+    },
+    {
+      "id": "LTA-R68",
+      "lane": "ga13-foundations",
+      "predicate": "transforms",
+      "actor": "The I",
+      "recipient": "Physical, etheric and astral organization",
+      "result": "Chapter IV opens with four members, including the vehicle of the I, and links the activity of the I to the subsequent development of the soul and spiritual members.",
+      "locator": "§1",
+      "stage": "Human constitution",
+      "concepts": [
+        "physical",
+        "etheric",
+        "astral",
+        "sentient",
+        "intellectual",
+        "consciousness",
+        "spirit-self",
+        "life-spirit",
+        "spirit-man",
+        "i"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R69",
+      "lane": "ga13-seven",
+      "predicate": "groups",
+      "actor": "Steiner’s seven-member presentation in GA 13",
+      "recipient": "The members of the detailed account",
+      "result": "GA 13 pairs astral body with sentient soul and consciousness soul with Spirit-Self. In this outline it calls the intellectual soul the I insofar as it participates in the I before becoming conscious of its spiritual nature.",
+      "locator": "§25",
+      "stage": "Human constitution",
+      "concepts": [
+        "physical",
+        "etheric",
+        "astral",
+        "sentient",
+        "intellectual",
+        "consciousness",
+        "spirit-self",
+        "life-spirit",
+        "spirit-man",
+        "i"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "role_label": "Presentation"
+    },
+    {
+      "id": "LTA-R70",
+      "lane": "human-work",
+      "predicate": "transforms",
+      "actor": "The I",
+      "recipient": "Etheric organization",
+      "result": "Steiner describes Life Spirit as emerging through the I’s sustained work upon the etheric body.",
+      "locator": "§§21–22",
+      "stage": "Human constitution",
+      "concepts": [
+        "i",
+        "etheric",
+        "life-spirit"
+      ],
+      "inherited_ids": [
+        "HC02",
+        "HC05"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R71",
+      "lane": "human-work",
+      "predicate": "transforms",
+      "actor": "The I",
+      "recipient": "The spiritual forces underlying physical organization",
+      "result": "GA 13 names Spirit Man in this account of conscious work upon the forces underlying the physical body.",
+      "locator": "§§23–24",
+      "stage": "Human constitution",
+      "concepts": [
+        "i",
+        "physical",
+        "spirit-man"
+      ],
+      "inherited_ids": [
+        "HC03",
+        "HC06"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
     }
   ],
   "layers": [
@@ -2003,6 +2459,156 @@
           "label": "Moon and preparation for birth",
           "relations": [
             "LTA-R59"
+          ]
+        }
+      ]
+    }
+  ],
+  "constitutions": [
+    {
+      "id": "ga9-nine",
+      "label": "GA 9 · Nine members",
+      "title": "The nine members in GA 9",
+      "relation": "LTA-R65",
+      "groups": [
+        {
+          "label": "Body",
+          "entries": [
+            [
+              "physical"
+            ],
+            [
+              "etheric"
+            ],
+            [
+              "soul-body"
+            ]
+          ]
+        },
+        {
+          "label": "Soul",
+          "entries": [
+            [
+              "sentient"
+            ],
+            [
+              "intellectual"
+            ],
+            [
+              "consciousness"
+            ]
+          ]
+        },
+        {
+          "label": "Spirit",
+          "entries": [
+            [
+              "spirit-self"
+            ],
+            [
+              "life-spirit"
+            ],
+            [
+              "spirit-man"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ga9-seven",
+      "label": "GA 9 · Seven parts",
+      "title": "The seven parts in GA 9",
+      "relation": "LTA-R66",
+      "groups": [
+        {
+          "label": "Seven parts",
+          "entries": [
+            [
+              "physical"
+            ],
+            [
+              "etheric"
+            ],
+            [
+              "soul-body",
+              "sentient"
+            ],
+            [
+              "intellectual"
+            ],
+            [
+              "consciousness",
+              "spirit-self"
+            ],
+            [
+              "life-spirit"
+            ],
+            [
+              "spirit-man"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ga13-four",
+      "label": "GA 13 · Four members",
+      "title": "The four-member outline in GA 13",
+      "relation": "LTA-R68",
+      "groups": [
+        {
+          "label": "Opening outline",
+          "entries": [
+            [
+              "physical"
+            ],
+            [
+              "etheric"
+            ],
+            [
+              "astral"
+            ],
+            [
+              "i"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ga13-seven",
+      "label": "GA 13 · Seven members",
+      "title": "The seven members in GA 13",
+      "relation": "LTA-R69",
+      "groups": [
+        {
+          "label": "Seven members",
+          "entries": [
+            [
+              "physical"
+            ],
+            [
+              "etheric"
+            ],
+            [
+              "astral",
+              "sentient"
+            ],
+            [
+              "i",
+              "intellectual"
+            ],
+            [
+              "spirit-self",
+              "consciousness"
+            ],
+            [
+              "life-spirit"
+            ],
+            [
+              "spirit-man"
+            ]
           ]
         }
       ]

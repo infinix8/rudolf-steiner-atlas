@@ -34,10 +34,11 @@ function link(label, href, className) {
   return node;
 }
 
-function conceptURL(id, account) {
+function conceptURL(id, account, outline) {
   const params = new URLSearchParams({ concept: id });
   if (layer.value === 'comparison' || id === 'TIP') params.set('layer', 'comparison');
   if (account) params.set('account', account);
+  if (outline) params.set('outline', outline);
   return '?' + params + '#tree-detail';
 }
 
@@ -45,6 +46,10 @@ function journeyURL(journey, step) {
   const params = new URLSearchParams({ journey: journey.id });
   if (step) params.set('step', step.id);
   return '?' + params + (step ? '#journey-stage' : '#tree-journey');
+}
+
+function constitutionURL(model) {
+  return '?' + new URLSearchParams({constitution: model.id}) + '#tree-constitution';
 }
 
 function sourceLink(source) {
@@ -148,16 +153,56 @@ function journeyAccounts(active) {
   return accounts;
 }
 
-function activateJourney(url, focus = get('tree-journey')) {
+function activateView(view, url, focus = get('tree-' + view)) {
   get('tree-concept-view').hidden = true;
   get('tree-concept-mode').removeAttribute('aria-current');
-  get('tree-journey-mode').setAttribute('aria-current', 'page');
-  get('tree-journey-mode').href = url;
-  get('tree-journey').hidden = false;
-  if (location.hash === '#journey-stage' || location.hash === '#tree-journey') {
+  const tab = get('tree-' + view + '-mode');
+  tab.setAttribute('aria-current', 'page');
+  tab.href = url;
+  get('tree-' + view).hidden = false;
+  if (location.hash === '#' + focus.id) {
     focus.focus({preventScroll: true});
     focus.scrollIntoView({block: 'start'});
   }
+}
+
+function renderConstitution(params) {
+  const model = data.constitutions.find((item) => item.id === params.get('constitution')) || data.constitutions[0];
+  const row = data.relations.find((item) => item.id === model.relation);
+  const lane = data.lanes.find((item) => item.id === row.lane);
+  const nav = element('nav', null, 'picks constitution-models');
+  nav.setAttribute('aria-label', 'Constitution outlines');
+  for (const item of data.constitutions) {
+    const target = link(item.label, constitutionURL(item), 'pick');
+    if (item.id === model.id) target.setAttribute('aria-current', 'page');
+    nav.append(target);
+  }
+  const opening = element('header', null, 'panel constitution-opening');
+  opening.append(element('h2', model.title), nav, element('p', row.result),
+    element('p', [lane.stage, row.locator, grades[row.grade], row.id].join(' · '), 'hint'),
+    sourceLink(data.sources[lane.source]));
+
+  const groups = element('div', null, 'constitution-groups');
+  if (model.groups.length === 1) groups.classList.add('constitution-groups-unified');
+  for (const group of model.groups) {
+    const panel = element('section', null, 'panel constitution-group');
+    const list = element('ol', null, 'constitution-entries');
+    for (const entry of group.entries) {
+      const tile = element('li');
+      if (entry.length > 1) tile.classList.add('constitution-shared-entry');
+      for (const id of entry) {
+        if (id === 'intellectual' && entry.includes('i')) {
+          tile.append(element('span', 'Name used in this outline for', 'hint'));
+        }
+        tile.append(link(concepts.get(id).label, conceptURL(id, lane.id, model.id)));
+      }
+      list.append(tile);
+    }
+    panel.append(element('h3', group.label), list);
+    groups.append(panel);
+  }
+  get('tree-constitution').replaceChildren(opening, groups);
+  activateView('constitution', constitutionURL(model));
 }
 
 function renderJourneyComparison() {
@@ -188,7 +233,7 @@ function renderJourneyComparison() {
   }
   const question = element('p', 'Open question. Do the passages describe different modes of access?', 'panel journey-comparison-question');
   get('tree-journey').replaceChildren(opening, cards, question);
-  activateJourney(comparisonURL);
+  activateView('journey', comparisonURL);
 }
 
 function renderJourney(params) {
@@ -247,7 +292,7 @@ function renderJourney(params) {
   const workspace = element('div', null, 'tree-workspace journey-workspace');
   workspace.append(route, panel);
   region.replaceChildren(opening, workspace);
-  activateJourney(journeyURL(journey, step), location.hash === '#journey-stage' ? panel : region);
+  activateView('journey', journeyURL(journey, step), location.hash === '#journey-stage' ? panel : region);
 }
 
 function currentConcept() {
@@ -264,6 +309,15 @@ function render() {
   detail.replaceChildren(title, element('p', concept.overview, 'tree-overview'),
     element('p', concept.explanation, 'tree-explanation'));
   if (concept.route) detail.append(link('Open the Atlas dossier', concept.route, 'tree-link'));
+  const params = new URLSearchParams(location.search);
+  const outlines = data.constitutions.filter(({groups}) =>
+    groups.some(({entries}) => entries.some((entry) => entry.includes(concept.id))));
+  const outline = outlines.find((model) => model.id === params.get('outline')) || outlines[0];
+  if (outline) {
+    const guide = element('p');
+    guide.append(link('Human constitution guide', constitutionURL(outline)));
+    detail.append(guide);
+  }
   const relevant = new Set(visible.filter((relation) => relation.concepts.includes(concept.id)).map((r) => r.lane));
   const lanes = data.lanes.filter((lane) => relevant.has(lane.id));
   detail.append(element('h3', 'Explore the source accounts'));
@@ -272,9 +326,9 @@ function render() {
     return;
   }
   if (!relevant.has(selectedLane)) selectedLane = lanes[0].id;
-  const requestedAccount = new URLSearchParams(location.search).get('account');
+  const requestedAccount = params.get('account');
   if (requestedAccount && requestedAccount !== selectedLane) {
-    history.replaceState(null, '', conceptURL(concept.id, selectedLane));
+    history.replaceState(null, '', conceptURL(concept.id, selectedLane, params.get('outline')));
   }
   const controls = element('div', null, 'picks tree-lanes');
   const panel = element('section', null, 'tree-lane');
@@ -286,7 +340,7 @@ function render() {
     button.setAttribute('aria-pressed', String(lane.id === selectedLane));
     button.addEventListener('click', () => {
       selectedLane = lane.id;
-      history.replaceState(null, '', conceptURL(concept.id, selectedLane));
+      history.replaceState(null, '', conceptURL(concept.id, selectedLane, params.get('outline')));
       for (const sibling of controls.children) sibling.setAttribute('aria-pressed', String(sibling === button));
       showLane(panel, lane, visible.filter((r) => r.lane === lane.id));
     });
@@ -319,6 +373,10 @@ async function start() {
   data = await response.json();
   concepts = new Map(data.concepts.map((concept) => [concept.id, concept]));
   const params = new URLSearchParams(location.search);
+  if (params.has('constitution')) {
+    renderConstitution(params);
+    return;
+  }
   if (params.has('journey')) {
     if (params.get('journey') === 'compare') renderJourneyComparison();
     else renderJourney(params);
@@ -331,7 +389,7 @@ async function start() {
   search.addEventListener('input', () => rebuildNavigation(visibleRelations(), currentConcept().id));
   evidence.addEventListener('change', render);
   layer.addEventListener('change', () => {
-    history.replaceState(null, '', conceptURL(currentConcept().id, selectedLane));
+    history.replaceState(null, '', conceptURL(currentConcept().id, selectedLane, params.get('outline')));
     render();
   });
   render();

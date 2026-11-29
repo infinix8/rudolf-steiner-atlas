@@ -53,7 +53,19 @@
 .tree-question { margin-top: 1.2rem; color: var(--muted); }
 .tree-question summary { cursor: pointer; color: var(--teal); }
 .tree-modes { margin-bottom: 1rem; }
-.tree-modes [aria-current], .journey-accounts [aria-current] { border-color: var(--gold); color: var(--gold); }
+.tree-modes [aria-current], .journey-accounts [aria-current], .constitution-models [aria-current] { border-color: var(--gold); color: var(--gold); }
+.constitution-opening { margin-bottom: 1rem; }
+.constitution-opening p { max-width: 72ch; }
+.constitution-opening .tree-link { min-height: auto; }
+.constitution-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
+.constitution-group h3 { margin-top: 0; }
+.constitution-entries { display: grid; gap: .55rem; margin: 0; padding: 0; list-style: none; }
+.constitution-groups-unified .constitution-entries { grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); }
+.constitution-entries li { padding: .35rem .75rem; border: 1px solid var(--line); border-left: .18rem solid var(--teal); border-radius: .28rem; background: var(--bg); }
+.constitution-entries .constitution-shared-entry { border-left-color: var(--gold); }
+.constitution-entries a { display: flex; align-items: center; min-height: 2.65rem; }
+.constitution-entries a + a { border-top: 1px solid var(--line); }
+.constitution-entries .hint { display: block; margin: 0; }
 .journey-opening { margin-bottom: 1rem; }
 .journey-opening p { max-width: 72ch; }
 .journey-opening .tree-link { min-height: auto; }

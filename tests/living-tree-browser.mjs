@@ -133,6 +133,36 @@ try {
   await page.getByRole('link', {name: 'Compare accounts', exact: true}).click();
   await page.getByRole('heading', {name: 'Jupiter and Saturn between lives', exact: true}).waitFor();
 
+  await page.goto(root + '/atlas/living-cosmos.html?view=human&node=etheric');
+  await page.getByRole('link', {name: /Compare the source accounts/}).click();
+  await page.getByRole('heading', {name: 'Etheric body', exact: true}).waitFor();
+  await page.getByRole('link', {name: 'Human constitution guide', exact: true}).click();
+  const constitution = page.getByRole('region', {name: 'Human constitution', exact: true});
+  const models = constitution.getByRole('navigation', {name: 'Constitution outlines'});
+  await constitution.getByRole('heading', {name: 'The nine members in GA 9'}).waitFor();
+  assert.equal(await constitution.locator('.constitution-entries li').count(), 9);
+  assert.deepEqual(await constitution.locator('.constitution-group h3').allTextContents(), ['Body', 'Soul', 'Spirit']);
+  assert.equal(await constitution.getByRole('link', {name: /GA 9 · Theosophy/}).getAttribute('href'),
+    'https://rsarchive.org/Books/GA009/English/SOL/GA009_c01.html');
+  await models.getByRole('link', {name: 'GA 9 · Seven parts'}).click();
+  await constitution.getByRole('heading', {name: 'The seven parts in GA 9'}).waitFor();
+  assert.equal(await constitution.locator('.constitution-entries li').count(), 7);
+  assert.equal(await constitution.locator('.constitution-shared-entry').count(), 2);
+  await constitution.getByRole('link', {name: 'Soul body', exact: true}).click();
+  await page.locator('#tree-account').getByRole('link', {name: /GA 9 ·/}).waitFor();
+  assert.equal(new URL(page.url()).searchParams.get('account'), 'ga9-constitution');
+  await page.getByRole('link', {name: 'Human constitution guide', exact: true}).click();
+  await constitution.getByRole('heading', {name: 'The seven parts in GA 9'}).waitFor();
+  await models.getByRole('link', {name: 'GA 13 · Four members'}).click();
+  await constitution.getByRole('heading', {name: 'The four-member outline in GA 13'}).waitFor();
+  assert.deepEqual(await constitution.locator('.constitution-entries a').allTextContents(),
+    ['Physical body', 'Etheric body', 'Astral body', 'Human “I”']);
+  await models.getByRole('link', {name: 'GA 13 · Seven members'}).click();
+  await constitution.getByRole('heading', {name: 'The seven members in GA 13'}).waitFor();
+  assert.equal(await constitution.locator('.constitution-entries li').count(), 7);
+  assert.match(await constitution.innerText(), /insofar as it participates in the I/);
+  assert.equal(await models.locator('[aria-current="page"]').textContent(), 'GA 13 · Seven members');
+
   const mobile = await browser.newPage({viewport: {width: 390, height: 844}, isMobile: true, hasTouch: true});
   mobile.on('pageerror', (error) => errors.push(error.message));
   await mobile.goto(root + '/atlas/living-cosmos.html?view=human&node=heart');
@@ -156,6 +186,13 @@ try {
   assert.match(await mobile.locator('#journey-stage').innerText(), /mentions them in reverse order in §21/);
   await mobile.getByRole('link', {name: 'Compare accounts', exact: true}).tap();
   await mobile.getByRole('heading', {name: 'Jupiter and Saturn between lives', exact: true}).waitFor();
+  assert.equal(await mobile.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+  await mobile.goto(root + '/atlas/human-evolution.html');
+  await mobile.getByRole('link', {name: 'Human constitution', exact: true}).tap();
+  await mobile.getByRole('heading', {name: 'The nine members in GA 9'}).waitFor();
+  assert.equal(await mobile.evaluate(() => document.activeElement.id), 'tree-constitution');
+  await mobile.getByRole('link', {name: 'GA 13 · Seven members'}).tap();
+  await mobile.getByRole('heading', {name: 'The seven members in GA 13'}).waitFor();
   assert.equal(await mobile.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
   assert.deepEqual(errors, []);
   console.log('Living Tree browser checks passed across desktop and mobile.');

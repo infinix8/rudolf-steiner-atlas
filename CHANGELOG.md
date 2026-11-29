@@ -1,3 +1,9 @@
+## 2026-11-29 — Living Tree human constitution
+
+- Added four interactive outlines of human constitution from GA 9 and GA 13, with links to the original passages.
+- Connected bodily, soul and spiritual concepts to Living Cosmos and the human evolution explorer.
+- Distinguished GA 9’s soul body from GA 13’s astral body and recorded three separate transformation relationships.
+
 ## 2026-11-29 — Compare the two Between Lives itineraries
 
 - Added a side-by-side comparison of the GA 227 and GA 231 outer passages, with source and stage links.

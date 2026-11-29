@@ -88,7 +88,24 @@ def main():
                 source = sources[lanes[row['lane']]['source']]
                 assert source['ga'] == journey['ga'] and row['tradition'] == 'steiner', f'Mixed source scope in {key}/{step_id}'
             seen.update(records)
-    print(f'Living Tree validated: {len(concepts)} concepts, {len(relations)} relationships, {len(lanes)} source accounts, {stage_count} itinerary stages')
+    outlines = by_id(data['constitutions'])
+    outline_sizes = {'ga9-nine': 9, 'ga9-seven': 7, 'ga13-four': 4, 'ga13-seven': 7}
+    assert outlines.keys() == outline_sizes.keys(), 'Missing or unexpected constitution outlines'
+    for key, outline in outlines.items():
+        row = relations[outline['relation']]
+        source = sources[lanes[row['lane']]['source']]
+        expected_ga = 'GA ' + key.split('-')[0][2:]
+        assert source['ga'] == expected_ga and row['context'] == 'human', f'Mixed source scope in {key}'
+        groups = outline['groups']
+        assert all(group['label'] and group['entries'] for group in groups), f'Empty constitution group in {key}'
+        entries = [entry for group in groups for entry in group['entries']]
+        members = [member for entry in entries for member in entry]
+        assert len(entries) == outline_sizes[key] and all(entries), f'Incorrect member count in {key}'
+        assert len(members) == len(set(members)) and set(members) <= set(row['concepts']), f'Unsupported or repeated member in {key}'
+        assert all(concepts[member]['type'] == 'human_member' for member in members), f'Incorrect member type in {key}'
+
+    print(f'Living Tree validated: {len(concepts)} concepts, {len(relations)} relationships, {len(lanes)} source accounts, '
+          f'{stage_count} itinerary stages, {len(outlines)} constitution outlines')
 
 
 if __name__ == '__main__':
