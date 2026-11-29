@@ -6,12 +6,16 @@ const layer = get('tree-layer');
 const evidence = get('tree-evidence');
 const dimensions = {
   origins: 'Spiritual origins',
+  'hierarchy-1': 'First Hierarchy',
+  'hierarchy-2': 'Second Hierarchy',
+  'hierarchy-3': 'Third Hierarchy',
   cosmos: 'The differentiated cosmos',
   human: 'Manifestation and the human being',
   evolution: 'Cosmic evolution and spiritual biography',
   participation: 'Freedom, love and creative participation',
 };
 const grades = { 'D-S': 'Direct Steiner account', S: 'Contextual reading', C: 'Comparative reading' };
+const comparisonURL = '?journey=compare#tree-journey';
 let data;
 let concepts;
 let selectedLane;
@@ -30,10 +34,22 @@ function link(label, href, className) {
   return node;
 }
 
-function conceptURL(id) {
+function conceptURL(id, account) {
   const params = new URLSearchParams({ concept: id });
   if (layer.value === 'comparison' || id === 'TIP') params.set('layer', 'comparison');
+  if (account) params.set('account', account);
   return '?' + params + '#tree-detail';
+}
+
+function journeyURL(journey, step) {
+  const params = new URLSearchParams({ journey: journey.id });
+  if (step) params.set('step', step.id);
+  return '?' + params + (step ? '#journey-stage' : '#tree-journey');
+}
+
+function sourceLink(source) {
+  const title = [source.ga, source.date].filter(Boolean).join(' · ') || 'Published reference';
+  return link(title + ' · ' + source.title, source.url, 'tree-link');
 }
 
 function visibleRelations() {
@@ -54,7 +70,8 @@ function rebuildNavigation(visible, id) {
   const results = data.concepts.filter((concept) => eligible.has(concept.id) &&
     terms.every((term) => localIndex.get(concept.id).includes(term)));
   for (const [key, title] of Object.entries(dimensions)) {
-    const matches = results.filter((concept) => concept.dimension === key);
+    const matches = results.filter((concept) =>
+      (concept.hierarchy ? 'hierarchy-' + concept.hierarchy : concept.dimension) === key);
     if (!matches.length) continue;
     const group = element('ul');
     for (const concept of matches) {
@@ -89,19 +106,148 @@ function relationshipStep(relation) {
 }
 
 function showLane(target, lane, relations) {
-  const source = data.sources[lane.source];
-  const title = [source.ga, source.date].filter(Boolean).join(' · ') || 'Published reference';
   target.replaceChildren(element('h3', lane.label), element('p', lane.stage, 'hint'));
   target.dataset.tradition = relations[0].tradition;
   const list = element('ul', null, 'tree-steps');
-  list.append(...relations.map(relationshipStep));
-  target.append(list, element('p', lane.limitation, 'hint'), link(title + ' · ' + source.title, source.url, 'tree-link'));
+  const selectedConcept = currentConcept().id;
+  const mixed = relations.some((relation) => !relation.concepts.includes(selectedConcept));
+  for (const relation of relations) {
+    const step = relationshipStep(relation);
+    if (mixed && relation.concepts.includes(selectedConcept)) step.classList.add('tree-step-selected');
+    list.append(step);
+  }
+  target.append(list, element('p', lane.limitation, 'hint'), sourceLink(data.sources[lane.source]));
+  const records = new Set(relations.filter((row) => row.concepts.includes(selectedConcept)).map((row) => row.id));
+  const itineraryLinks = data.journeys.flatMap((journey) => journey.steps
+    .filter((step) => step.relations.some((id) => records.has(id)))
+    .map((step) => link(journey.ga + ' · ' + step.label, journeyURL(journey, step), 'pick')));
+  if (itineraryLinks.length) {
+    const jumps = element('div', null, 'picks');
+    jumps.append(...itineraryLinks);
+    target.append(element('h3', 'Read in the itinerary', 'tree-related'), jumps);
+  }
   const related = [...new Set(relations.flatMap((relation) => relation.concepts))]
-    .filter((id) => id !== currentConcept().id);
+    .filter((id) => id !== selectedConcept);
   if (!related.length) return;
   const links = element('div', null, 'picks');
-  links.append(...related.map((id) => link(concepts.get(id).label, conceptURL(id), 'pick')));
+  links.append(...related.map((id) => link(concepts.get(id).label, conceptURL(id, lane.id), 'pick')));
   target.append(element('h3', 'Follow a related concept', 'tree-related'), links);
+}
+
+function journeyAccounts(active) {
+  const accounts = element('nav', null, 'picks journey-accounts');
+  accounts.setAttribute('aria-label', 'Source itineraries');
+  for (const item of data.journeys) {
+    const target = link(item.label, journeyURL(item), 'pick');
+    if (item.id === active) target.setAttribute('aria-current', 'page');
+    accounts.append(target);
+  }
+  const comparison = link('Compare accounts', comparisonURL, 'pick');
+  if (active === 'compare') comparison.setAttribute('aria-current', 'page');
+  accounts.append(comparison);
+  return accounts;
+}
+
+function activateJourney(url, focus = get('tree-journey')) {
+  get('tree-concept-view').hidden = true;
+  get('tree-concept-mode').removeAttribute('aria-current');
+  get('tree-journey-mode').setAttribute('aria-current', 'page');
+  get('tree-journey-mode').href = url;
+  get('tree-journey').hidden = false;
+  if (location.hash === '#journey-stage' || location.hash === '#tree-journey') {
+    focus.focus({preventScroll: true});
+    focus.scrollIntoView({block: 'start'});
+  }
+}
+
+function renderJourneyComparison() {
+  const opening = element('header', null, 'panel journey-opening');
+  opening.append(element('h2', 'Jupiter and Saturn between lives'), journeyAccounts('compare'),
+    element('p', 'Compare how these two 1923 lecture accounts describe access to Jupiter and Saturn.'));
+  const cards = element('div', null, 'journey-comparison');
+  for (const journey of data.journeys) {
+    const card = element('article', null, 'panel journey-compare-card');
+    card.setAttribute('aria-label', journey.ga);
+    card.append(element('h3', journey.label));
+    const witnesses = new Set();
+    for (const id of journey.comparison_steps) {
+      const step = journey.steps.find((item) => item.id === id);
+      card.append(element('h4', step.label));
+      for (const number of step.relations) {
+        const row = data.relations.find((item) => item.id === number);
+        const lane = data.lanes.find((item) => item.id === row.lane);
+        witnesses.add(lane.source);
+        card.append(element('p', row.result), element('p', row.locator, 'hint'));
+      }
+      card.append(link('Open stage · ' + step.label, journeyURL(journey, step), 'tree-link'));
+    }
+    const citations = element('div', null, 'journey-witnesses');
+    for (const id of witnesses) citations.append(sourceLink(data.sources[id]));
+    card.append(citations);
+    cards.append(card);
+  }
+  const question = element('p', 'Open question. Do the passages describe different modes of access?', 'panel journey-comparison-question');
+  get('tree-journey').replaceChildren(opening, cards, question);
+  activateJourney(comparisonURL);
+}
+
+function renderJourney(params) {
+  const region = get('tree-journey');
+  const journey = data.journeys.find((item) => item.id === params.get('journey')) ?? data.journeys[0];
+  const step = journey.steps.find((item) => item.id === params.get('step')) ?? journey.steps[0];
+
+  const counterpart = data.journeys.find((item) => item.id !== journey.id);
+  const comparison = counterpart.steps.find((item) => item.id === counterpart.comparison_steps[0]);
+  const opening = element('header', null, 'panel journey-opening');
+  opening.append(element('h2', journey.title), journeyAccounts(journey.id), element('p', journey.summary),
+    link('Compare the outer passages in ' + counterpart.ga, journeyURL(counterpart, comparison), 'tree-link'));
+
+  const route = element('nav', null, 'panel journey-route');
+  route.setAttribute('aria-label', 'Itinerary stages');
+  const stages = element('ol');
+  for (const item of journey.steps) {
+    const entry = element('li');
+    const target = link(item.label, journeyURL(journey, item));
+    if (item.id === step.id) target.setAttribute('aria-current', 'step');
+    entry.append(target);
+    stages.append(entry);
+  }
+  route.append(element('h3', 'Stages'), stages);
+
+  const panel = element('article', null, 'panel journey-stage');
+  panel.id = 'journey-stage';
+  panel.tabIndex = -1;
+  const heading = element('h3', step.label);
+  heading.id = 'journey-stage-title';
+  panel.setAttribute('aria-labelledby', heading.id);
+  panel.append(heading);
+  const relations = step.relations.map((id) => data.relations.find((row) => row.id === id));
+  const lanes = [...new Set(relations.map((row) => row.lane))];
+  for (const id of lanes) {
+    const lane = data.lanes.find((item) => item.id === id);
+    const evidence = element('ul', null, 'tree-steps');
+    evidence.append(...relations.filter((row) => row.lane === id).map(relationshipStep));
+    panel.append(evidence, element('p', lane.limitation, 'hint'), sourceLink(data.sources[lane.source]));
+  }
+  const related = element('div', null, 'picks');
+  const ids = [...new Set(relations.flatMap((row) => row.concepts))];
+  for (const id of ids) {
+    const account = relations.find((row) => row.concepts.includes(id)).lane;
+    related.append(link(concepts.get(id).label, conceptURL(id, account), 'pick'));
+  }
+  panel.append(element('h4', 'Related concepts'), related);
+  const position = journey.steps.indexOf(step);
+  const adjacent = element('nav', null, 'picks journey-pager');
+  adjacent.setAttribute('aria-label', 'Adjacent itinerary stages');
+  for (const [direction, item] of [['Previous', journey.steps[position - 1]], ['Next', journey.steps[position + 1]]]) {
+    if (item) adjacent.append(link(direction + ' · ' + item.label, journeyURL(journey, item), 'pick'));
+  }
+  panel.append(adjacent);
+
+  const workspace = element('div', null, 'tree-workspace journey-workspace');
+  workspace.append(route, panel);
+  region.replaceChildren(opening, workspace);
+  activateJourney(journeyURL(journey, step), location.hash === '#journey-stage' ? panel : region);
 }
 
 function currentConcept() {
@@ -126,6 +272,10 @@ function render() {
     return;
   }
   if (!relevant.has(selectedLane)) selectedLane = lanes[0].id;
+  const requestedAccount = new URLSearchParams(location.search).get('account');
+  if (requestedAccount && requestedAccount !== selectedLane) {
+    history.replaceState(null, '', conceptURL(concept.id, selectedLane));
+  }
   const controls = element('div', null, 'picks tree-lanes');
   const panel = element('section', null, 'tree-lane');
   panel.id = 'tree-account';
@@ -136,6 +286,7 @@ function render() {
     button.setAttribute('aria-pressed', String(lane.id === selectedLane));
     button.addEventListener('click', () => {
       selectedLane = lane.id;
+      history.replaceState(null, '', conceptURL(concept.id, selectedLane));
       for (const sibling of controls.children) sibling.setAttribute('aria-pressed', String(sibling === button));
       showLane(panel, lane, visible.filter((r) => r.lane === lane.id));
     });
@@ -167,18 +318,27 @@ async function start() {
   if (!response.ok) throw new Error('Missing Living Tree data');
   data = await response.json();
   concepts = new Map(data.concepts.map((concept) => [concept.id, concept]));
-  localIndex = new Map(data.concepts.map((concept) => [concept.id, indexConcept(concept)]));
   const params = new URLSearchParams(location.search);
+  if (params.has('journey')) {
+    if (params.get('journey') === 'compare') renderJourneyComparison();
+    else renderJourney(params);
+    return;
+  }
+  localIndex = new Map(data.concepts.map((concept) => [concept.id, indexConcept(concept)]));
   layer.append(...data.layers.map((item) => new Option(item.label, item.id)));
   layer.value = params.get('layer') === 'comparison' || params.get('concept') === 'TIP' ? 'comparison' : 'steiner';
+  selectedLane = params.get('account');
   search.addEventListener('input', () => rebuildNavigation(visibleRelations(), currentConcept().id));
   evidence.addEventListener('change', render);
   layer.addEventListener('change', () => {
-    history.replaceState(null, '', conceptURL(currentConcept().id));
+    history.replaceState(null, '', conceptURL(currentConcept().id, selectedLane));
     render();
   });
   render();
-  if (location.hash === '#tree-detail') detail.scrollIntoView({block: 'start'});
+  if (location.hash === '#tree-detail') {
+    detail.focus({preventScroll: true});
+    detail.scrollIntoView({block: 'start'});
+  }
 }
 
 start().catch(() => {

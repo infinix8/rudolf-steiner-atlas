@@ -13,7 +13,8 @@
       "explanation": "GA 110 describes primordial fire substance as the beginning of a world-system plan becoming actual. GA 132 names a receiver for an offering and describes warmth as its outward appearance. The two lectures can be studied together while retaining the question each one answers.",
       "label": "Thrones · Spirits of Will",
       "open_question": "How closely do GA 110’s account of realization, GA 132’s account of the offering, and GA 13’s account of human development describe the same formative operation? The accounts name different recipients and results.",
-      "route": "agency.html"
+      "route": "agency.html",
+      "hierarchy": 1
     },
     {
       "id": "cherubim",
@@ -25,7 +26,8 @@
       "overview": "Cherubim appear as elaborators of an aim, recipients of an offering, and coordinators of planetary motion in distinct accounts.",
       "explanation": "The word “receives” has two different objects here. GA 110 speaks about receiving aims for elaboration. GA 132 speaks about receiving the offering of the Thrones. GA 136 treats the relation of planetary motion to its system.",
       "label": "Cherubim",
-      "route": "agency.html"
+      "route": "agency.html",
+      "hierarchy": 1
     },
     {
       "id": "seraphim",
@@ -37,7 +39,8 @@
       "overview": "In GA 110 the Seraphim receive the aims of a world system from the divine Trinity.",
       "explanation": "GA 110 treats their role at a world-system beginning. GA 136 describes a different activity, spiritual relations among celestial bodies. Keep the initiating source and the field of each activity explicit.",
       "label": "Seraphim",
-      "route": "agency.html"
+      "route": "agency.html",
+      "hierarchy": 1
     },
     {
       "id": "kyriotetes",
@@ -50,7 +53,8 @@
       "overview": "Steiner’s account distinguishes a capacity developed through Old Saturn from the giving of life in Old Sun.",
       "explanation": "In GA 13, their interaction with Old Saturn develops their capacities. In Old Sun the developing human being receives a life body. GA 132 describes a different gift of wisdom with Archangels as recipients.",
       "label": "Kyriotetes · Spirits of Wisdom",
-      "route": "agency.html"
+      "route": "agency.html",
+      "hierarchy": 2
     },
     {
       "id": "sun",
@@ -135,6 +139,247 @@
       "overview": "GA 132 follows a specific offering from the Thrones to the Cherubim and describes its appearance as warmth.",
       "explanation": "The passage distinguishes a spiritual activity, its receiver, and the form in which the activity appears to observation. These distinctions guide the comparison with GA 110 and GA 13.",
       "label": "The offering and warmth"
+    },
+    {
+      "id": "dynamis",
+      "type": "spiritual_hierarchy",
+      "aliases": [
+        "Spirits of Motion",
+        "Spirits of Movement",
+        "Dynameis",
+        "Powers"
+      ],
+      "dimension": "cosmos",
+      "overview": "Steiner links the Dynamis to the inner life and mobility of a planet and to the development of feeling in the human ancestor.",
+      "explanation": "In GA 13 the Spirits of Movement prepare on Old Sun and gain the capacity to give astral organization on Old Moon. Feeling accompanies life processes in the recipient. GA 136 uses mobility in a different setting, describing the activity within a planet.",
+      "label": "Dynamis · Spirits of Movement",
+      "route": "agency.html",
+      "hierarchy": 2
+    },
+    {
+      "id": "exusiai",
+      "type": "spiritual_hierarchy",
+      "aliases": [
+        "Spirits of Form",
+        "Elohim",
+        "Authorities",
+        "Potestates"
+      ],
+      "dimension": "cosmos",
+      "overview": "The Exusiai appear as form-giving beings. The object that receives their activity varies from one account to another.",
+      "explanation": "GA 136 describes the manifest shape of a planet. GA 13 describes a gift to the developing human being after the consciousness soul reaches a particular stage on Earth. The latter passage concerns the awakening of the I.",
+      "label": "Exusiai · Spirits of Form",
+      "route": "agency.html",
+      "hierarchy": 2
+    },
+    {
+      "id": "archai",
+      "type": "spiritual_hierarchy",
+      "aliases": [
+        "Spirits of Personality",
+        "Spirits of the Age",
+        "Time Spirits",
+        "Primal Beginnings",
+        "Zeitgeist"
+      ],
+      "dimension": "cosmos",
+      "overview": "Steiner places the human stage of the Archai on Old Saturn and describes their later activity at the scale of cultural epochs.",
+      "explanation": "In GA 13 the Archai foster independence in the human ancestor’s astral organization on Old Moon. GA 121 describes a separate role involving the succession of cultural epochs and the tasks of Archangels within an epoch.",
+      "label": "Archai · Spirits of Personality",
+      "route": "agency.html",
+      "hierarchy": 3
+    },
+    {
+      "id": "archangeloi",
+      "type": "spiritual_hierarchy",
+      "aliases": [
+        "Archangels",
+        "Spirits of Fire",
+        "Fire Spirits",
+        "Folk Spirits"
+      ],
+      "dimension": "cosmos",
+      "overview": "The Archangels pass through their human stage on Old Sun in Steiner’s chronology.",
+      "explanation": "GA 13 later describes their work on continuity across bodily renewals on Old Moon. GA 132 gives an Old Sun account of receiving and returning a gift of wisdom. GA 121 discusses collective cultural work and its mediation to individuals. The recipients differ across these accounts.",
+      "label": "Archangeloi · Archangels",
+      "route": "agency.html",
+      "hierarchy": 3
+    },
+    {
+      "id": "angeloi",
+      "type": "spiritual_hierarchy",
+      "aliases": [
+        "Angels",
+        "Sons of Life",
+        "Spirits of Twilight"
+      ],
+      "dimension": "cosmos",
+      "overview": "Steiner places the human stage of the Angels on Old Moon. Several passages connect them with the development and continuity of human experience.",
+      "explanation": "GA 13 describes their formative activity in earlier embodiments. GA 110 attributes continuity of individual incarnations to Angels and gives the governance of karma a different scope. GA 121 introduces another role as intermediaries between Archangels and individuals.",
+      "label": "Angeloi · Angels",
+      "route": "agency.html",
+      "hierarchy": 3
+    },
+    {
+      "id": "developing-humanity",
+      "type": "spiritual_being",
+      "aliases": [
+        "Humanity",
+        "Human being",
+        "Human ancestor",
+        "Developing human being",
+        "Human I",
+        "Ego"
+      ],
+      "dimension": "human",
+      "overview": "The human being appears as a recipient of earlier formation and, on Earth, as a participant who can consciously work on what has been received.",
+      "explanation": "The human-stage comparison in GA 121 concerns self-consciousness. GA 13 distinguishes the development of the I on Earth from its subsequent conscious activity. Earlier hierarchies and present humanity reach comparable developmental thresholds under different conditions.",
+      "label": "Developing humanity",
+      "route": "human-evolution.html"
+    },
+    {
+      "id": "old-moon",
+      "type": "cosmic_evolutionary_embodiment",
+      "aliases": [
+        "Ancient Moon",
+        "Third embodiment",
+        "Moon evolution"
+      ],
+      "dimension": "evolution",
+      "overview": "Old Moon is the third embodiment in Steiner’s esoteric account of evolution.",
+      "explanation": "GA 13 places the emergence of human feeling and the acquisition of astral organization here. It also describes several kinds of formative activity by the Third Hierarchy. GA 121 situates the Angels’ human stage on Old Moon.",
+      "label": "Old Moon",
+      "route": "chronology-time-dial.html#cos-moon"
+    },
+    {
+      "id": "earth",
+      "type": "cosmic_evolutionary_embodiment",
+      "aliases": [
+        "Earth embodiment",
+        "Earth evolution",
+        "Fourth embodiment"
+      ],
+      "dimension": "evolution",
+      "overview": "Earth is the fourth embodiment in Steiner’s esoteric sequence. GA 121 places humanity’s own stage of self-consciousness here.",
+      "explanation": "GA 13 describes earlier human organization becoming capable of the I. Separate passages distinguish acquiring the capacity from consciously exercising it. The Atlas chronology gives the broader stages of Earth evolution.",
+      "label": "Earth",
+      "route": "chronology-time-dial.html#cos-earth"
+    },
+    {
+      "id": "moon",
+      "type": "cosmic_sphere",
+      "aliases": [
+        "Lunar sphere"
+      ],
+      "dimension": "cosmos",
+      "overview": "Steiner gives the lunar sphere distinct roles in the outward and return passages.",
+      "explanation": "GA 227 associates early lunar experience with a backward encounter with earthly life. GA 231 describes early encounters in the lunar sphere and links the return passage to preparation for birth.",
+      "label": "Moon",
+      "route": "planetary-sphere.html?sphere=moon"
+    },
+    {
+      "id": "mercury",
+      "type": "cosmic_sphere",
+      "aliases": [
+        "Mercury sphere"
+      ],
+      "dimension": "cosmos",
+      "overview": "In the selected lectures, Mercury names a spiritual influence in the interval between earthly lives.",
+      "explanation": "GA 227 describes a forward-driving activity of Mercury beings alongside Venus beings. GA 231 connects the outward Mercury passage with dawning understanding and names Mercury and Venus together again on the return.",
+      "label": "Mercury",
+      "route": "planetary-sphere.html?sphere=mercury"
+    },
+    {
+      "id": "venus",
+      "type": "cosmic_sphere",
+      "aliases": [
+        "Venus sphere"
+      ],
+      "dimension": "cosmos",
+      "overview": "GA 231 relates the outward Venus passage to cosmic love and the human will.",
+      "explanation": "GA 227 describes the Venus influence alongside Mercury in its account of the early soul-world passage. GA 231 relates the two spheres to additional organ germs on the return.",
+      "label": "Venus",
+      "route": "planetary-sphere.html?sphere=venus"
+    },
+    {
+      "id": "mars",
+      "type": "cosmic_sphere",
+      "aliases": [
+        "Mars sphere",
+        "Cosmic speech",
+        "World Word"
+      ],
+      "dimension": "cosmos",
+      "overview": "The Mars sphere is associated with cosmic speech in GA 231 and is the last directly named outer passage before the planetoid region in the selected GA 227 account.",
+      "explanation": "GA 231 distinguishes participation in cosmic speech outward from the formative work assigned to the return through Mars. In GA 227 Mars precedes a qualified reception of Jupiter and Saturn influences.",
+      "label": "Mars",
+      "route": "planetary-sphere.html?sphere=mars"
+    },
+    {
+      "id": "jupiter",
+      "type": "cosmic_sphere",
+      "aliases": [
+        "Jupiter sphere",
+        "Cosmic thought"
+      ],
+      "dimension": "cosmos",
+      "overview": "The two 1923 lecture cycles describe different ways of receiving Jupiter’s influences.",
+      "explanation": "GA 227 describes reception through the planetoid region. GA 231 describes passing through Jupiter and later relates the return to the germ of human thinking.",
+      "label": "Jupiter",
+      "route": "planetary-sphere.html?sphere=jupiter",
+      "open_question": "Does GA 227’s present-age restriction describe a different kind of access from the passage through Jupiter narrated in GA 231? The selected passages leave that relation open."
+    },
+    {
+      "id": "saturn",
+      "type": "cosmic_sphere",
+      "aliases": [
+        "Saturn sphere",
+        "Cosmic memory"
+      ],
+      "dimension": "cosmos",
+      "overview": "GA 231 links Saturn with the preservation of planetary memory and the later preparation of a human capacity for remembering.",
+      "explanation": "GA 227 describes Saturn impulses reaching the individual through the planetoid region in its present-age account. Saturn here refers to a sphere in spiritual geography.",
+      "label": "Saturn",
+      "route": "planetary-sphere.html?sphere=saturn",
+      "open_question": "GA 227 describes reception of Saturn impulses in the planetoid region. GA 231 names a Saturn passage and a return through Saturn. Whether these describe different modes of access remains open."
+    },
+    {
+      "id": "planetoid-region",
+      "type": "spiritual_experience",
+      "aliases": [
+        "Asteroid region",
+        "Minor planets"
+      ],
+      "dimension": "evolution",
+      "overview": "GA 227 uses the region of the minor planets to describe mediated reception of Jupiter and Saturn influences.",
+      "explanation": "The 28 August 1923 lecture distinguishes this present-age account from the wider outer sequence it outlines. The 31 August lecture again describes return after the individual has received Saturn impulses there.",
+      "label": "Planetoid region"
+    },
+    {
+      "id": "fixed-star-region",
+      "type": "spiritual_experience",
+      "aliases": [
+        "Fixed stars",
+        "Stellar region"
+      ],
+      "dimension": "evolution",
+      "overview": "GA 231 describes a passage beyond planetary activity into a spiritual field associated with the fixed stars.",
+      "explanation": "In the 17 November evening account, this phase completes the shaping of the spiritual head germ before the return passage begins.",
+      "label": "Fixed-star region"
+    },
+    {
+      "id": "reincarnation",
+      "type": "spiritual_experience",
+      "aliases": [
+        "Between lives",
+        "Life between death and rebirth",
+        "Rebirth"
+      ],
+      "dimension": "evolution",
+      "overview": "The dated lectures describe different spiritual itineraries between earthly lives.",
+      "explanation": "Compare the witness-specific phases and the terms used for perception and participation. The accounts can share a theme without assigning the same sequence or conditions.",
+      "label": "Life between death and rebirth",
+      "route": "living-cosmos.html?view=graph&node=reincarnation"
     }
   ],
   "sources": {
@@ -179,6 +424,54 @@
       "date": "",
       "title": "Gerald del Campo, Introduction to Qabalah",
       "url": "https://hermetic.net/casa_del_campo/introduction-to-qabalah"
+    },
+    "ga121-i": {
+      "ga": "GA 121",
+      "date": "1910-06-07",
+      "title": "The Mission of the Individual Folk Souls, Lecture I",
+      "url": "https://rsarchive.org/Lectures/GA121/English/RSP1970/19100607p02.html"
+    },
+    "ga110-vi": {
+      "ga": "GA 110",
+      "date": "1909-04-15",
+      "title": "Spiritual Hierarchies, Lecture VI",
+      "url": "https://rsarchive.org/Lectures/GA110/English/SOL/19090415p01.html"
+    },
+    "ga13-ii": {
+      "ga": "GA 13",
+      "date": "",
+      "title": "Occult Science, Chapter II",
+      "url": "https://rsarchive.org/Books/GA013/English/AP1972/GA013_c02.html"
+    },
+    "ga227-27": {
+      "ga": "GA 227",
+      "date": "1923-08-27",
+      "title": "Experiences Between Death and a New Birth",
+      "url": "https://rsarchive.org/Lectures/GA227/English/SOL/19230827p01.html"
+    },
+    "ga227-28": {
+      "ga": "GA 227",
+      "date": "1923-08-28",
+      "title": "The Spiritual and Cosmic Existence of Human Beings After Death",
+      "url": "https://rsarchive.org/Lectures/GA227/English/SOL/19230828p01.html"
+    },
+    "ga227-29": {
+      "ga": "GA 227",
+      "date": "1923-08-29",
+      "title": "Experiencing the World’s Past",
+      "url": "https://rsarchive.org/Lectures/GA227/English/SOL/19230829p01.html"
+    },
+    "ga227-31": {
+      "ga": "GA 227",
+      "date": "1923-08-31",
+      "title": "Humanity’s Entry into the Age of Freedom",
+      "url": "https://rsarchive.org/Lectures/GA227/English/SOL/19230831a01.html"
+    },
+    "ga231-iii": {
+      "ga": "GA 231",
+      "date": "1923-11-17",
+      "title": "Supersensible Man, Lecture III (afternoon)",
+      "url": "https://rsarchive.org/Lectures/GA231/English/APC1961/19231117a01.html"
     }
   },
   "lanes": [
@@ -237,6 +530,118 @@
       "source": "hermetic-tip",
       "stage": "Western Hermetic Qabalah · comparative reading",
       "limitation": "The Sun-to-Tiphareth route is an editorial comparison. The published Hermetic introduction supports the symbolic context."
+    },
+    {
+      "id": "new-capacities",
+      "label": "Feeling and the emergence of the I",
+      "source": "ga13-iv",
+      "stage": "Old Sun, Old Moon and Earth · human constitution",
+      "limitation": "In this account, preparing a spiritual capacity, giving something to the human ancestor and the human being exercising a capacity take place at different stages."
+    },
+    {
+      "id": "human-stages",
+      "label": "The four human stages",
+      "source": "ga121-i",
+      "stage": "Old Saturn, Old Sun, Old Moon and Earth · comparative development",
+      "limitation": "Steiner compares thresholds of self-consciousness. The beings and their forms of embodiment differ across the four stages."
+    },
+    {
+      "id": "cultural-scales",
+      "label": "Epoch, community and individual",
+      "source": "ga121-i",
+      "stage": "Earth · activity at three scales",
+      "limitation": "These passages describe Steiner’s historical esoteric account of cultural influence. They supply no basis for assigning fixed traits or spiritual status to living people or communities."
+    },
+    {
+      "id": "human-work",
+      "label": "The work of the human I",
+      "source": "ga13-ii",
+      "stage": "Human constitution · conscious development",
+      "limitation": "This account concerns activity undertaken by the individual with capacities available in human life. The origins of those capacities are treated in Chapter IV."
+    },
+    {
+      "id": "life-thread",
+      "label": "Continuity between lives",
+      "source": "ga110-vi",
+      "stage": "Earth · individual spiritual biography",
+      "limitation": "Steiner assigns the Angels a role in preserving continuity. In the same passage he distinguishes it from governing karma."
+    },
+    {
+      "id": "moon-formation",
+      "label": "Three formative activities on Old Moon",
+      "source": "ga13-iv",
+      "stage": "Old Moon · physical, etheric and astral organization",
+      "limitation": "The passage distinguishes three recipients and results within human organization. Its images of bodily development belong to Steiner’s esoteric chronology."
+    },
+    {
+      "id": "solar-imagery",
+      "label": "Cherubim and Angels on Old Sun",
+      "source": "ga13-iv",
+      "stage": "Old Sun · spiritual perception and human etheric organization",
+      "limitation": "GA 13 describes the Angels receiving imagery and working with it. GA 132 addresses Archangels receiving and returning an Old Sun gift in a different account."
+    },
+    {
+      "id": "early-review",
+      "label": "Backward experience after death",
+      "source": "ga227-27",
+      "stage": "GA 227 · early after-death experience",
+      "limitation": "The lecture frames this backward experience through an account of different directions of time."
+    },
+    {
+      "id": "lunar-judgment",
+      "label": "Moon and moral retrospect",
+      "source": "ga227-29",
+      "stage": "GA 227 · opening retrospective account",
+      "limitation": "Steiner attributes cosmic judgments to lunar beings within this account of the backward experience."
+    },
+    {
+      "id": "227-lunar-solar",
+      "label": "Early influences and the solar transition",
+      "source": "ga227-28",
+      "stage": "GA 227 · lunar and solar experience",
+      "limitation": "The lecture treats Moon, Mercury and Venus as influences in the early soul-world passage and warns that spatial descriptions of the transition are figurative."
+    },
+    {
+      "id": "227-outer",
+      "label": "Mars and mediated outer influences",
+      "source": "ga227-28",
+      "stage": "GA 227 · named outer sequence and present-age qualification",
+      "limitation": "Section 29 names the wider outer sequence. Section 30 describes the planetoid region as an intermediary for the present route."
+    },
+    {
+      "id": "227-return",
+      "label": "Encounter on the return journey",
+      "source": "ga227-31",
+      "stage": "GA 227 · return from the region of the minor planets",
+      "limitation": "The named return encounter belongs to the 31 August lecture. Its opening recap also names the wider sequence of outer spheres."
+    },
+    {
+      "id": "231-inner",
+      "label": "The outward inner spheres",
+      "source": "ga231-iii",
+      "stage": "GA 231 · Moon, Mercury, Venus and Sun",
+      "limitation": "This afternoon lecture places understanding, the will and feeling in different relationships. Its lunar descriptions belong to the spiritual account."
+    },
+    {
+      "id": "231-outer",
+      "label": "The outward Sun and outer spheres",
+      "source": "ga231-iv",
+      "stage": "GA 231 · outward planetary passages",
+      "limitation": "The evening lecture gives an account of first passages through Mars, Jupiter and Saturn, followed by a fixed-star phase."
+    },
+    {
+      "id": "231-capacities",
+      "label": "Return through Saturn, Jupiter and Mars",
+      "source": "ga231-iv",
+      "stage": "GA 231 · transformation toward a later embodiment",
+      "limitation": "Here capacities are described as spiritual germs. Their relation to earthly faculties differs from the earlier outward experience."
+    },
+    {
+      "id": "231-near-earth",
+      "label": "The return through Venus, Mercury and Moon",
+      "source": "ga231-iv",
+      "stage": "GA 231 · later return toward birth",
+      "limitation": "The lecture lists Venus before Mercury in §18 and mentions them in reverse order in §21. This itinerary groups the two passages."
     }
   ],
   "relations": [
@@ -402,7 +807,8 @@
       "locator": "§§12–17",
       "concepts": [
         "kyriotetes",
-        "old-sun"
+        "old-sun",
+        "archangeloi"
       ],
       "inherited_ids": [],
       "grade": "D-S",
@@ -418,12 +824,70 @@
       "result": "Earlier gifts become effective again through radiation and reflection.",
       "locator": "§§16–20",
       "concepts": [
-        "old-sun"
+        "old-sun",
+        "archangeloi"
       ],
       "inherited_ids": [],
       "grade": "S",
       "context": "cosmic",
       "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R18",
+      "lane": "planetary",
+      "predicate": "forms",
+      "actor": "Exusiai · Spirits of Form",
+      "recipient": "The planetary body",
+      "result": "Steiner attributes the body’s manifest shape to their activity.",
+      "locator": "§1",
+      "concepts": [
+        "exusiai"
+      ],
+      "inherited_ids": [
+        "HE12"
+      ],
+      "grade": "D-S",
+      "context": "cosmic",
+      "tradition": "steiner",
+      "stage": "Planetary account"
+    },
+    {
+      "id": "LTA-R19",
+      "lane": "planetary",
+      "predicate": "sustains",
+      "actor": "Dynamis · Spirits of Movement",
+      "recipient": "The internal life of the planet",
+      "result": "Steiner attributes inner mobility to their activity.",
+      "locator": "§1",
+      "concepts": [
+        "dynamis"
+      ],
+      "inherited_ids": [
+        "HE13"
+      ],
+      "grade": "D-S",
+      "context": "cosmic",
+      "tradition": "steiner",
+      "stage": "Planetary account"
+    },
+    {
+      "id": "LTA-R20",
+      "lane": "planetary",
+      "predicate": "mediates",
+      "actor": "Kyriotetes · Spirits of Wisdom",
+      "recipient": "The planet’s inner life",
+      "result": "Steiner ascribes to it an elementary consciousness and uses human astral consciousness as a comparison.",
+      "locator": "§1",
+      "concepts": [
+        "kyriotetes"
+      ],
+      "inherited_ids": [
+        "HE14"
+      ],
+      "grade": "D-S",
+      "context": "cosmic",
+      "tradition": "steiner",
+      "stage": "Planetary account"
     },
     {
       "id": "LTA-R11",
@@ -557,6 +1021,797 @@
       "grade": "D-S",
       "context": "human",
       "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R21",
+      "lane": "new-capacities",
+      "predicate": "prepares",
+      "actor": "Dynamis · Spirits of Movement",
+      "recipient": "The Spirits of Movement themselves",
+      "result": "They prepare on Old Sun. In the interval before Old Moon the preparation becomes the capacity to give astral organization.",
+      "locator": "§§39–40",
+      "concepts": [
+        "dynamis",
+        "old-sun",
+        "old-moon"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "stage": "Old Sun and the interval before Old Moon"
+    },
+    {
+      "id": "LTA-R22",
+      "lane": "new-capacities",
+      "predicate": "gives_to",
+      "actor": "Dynamis · Spirits of Movement",
+      "recipient": "The developing human being",
+      "result": "Astral organization is imparted. Pleasure and displeasure begin to accompany processes that were previously described as life processes.",
+      "locator": "§§39–40",
+      "concepts": [
+        "dynamis",
+        "old-moon",
+        "developing-humanity"
+      ],
+      "inherited_ids": [
+        "HE03",
+        "CE03"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "stage": "Old Moon"
+    },
+    {
+      "id": "LTA-R23",
+      "lane": "new-capacities",
+      "predicate": "gives_to",
+      "actor": "Exusiai · Spirits of Form",
+      "recipient": "The human being whose consciousness soul has matured",
+      "result": "Steiner describes the I awakening within the human being during Earth life.",
+      "locator": "§77",
+      "concepts": [
+        "exusiai",
+        "earth",
+        "developing-humanity"
+      ],
+      "inherited_ids": [
+        "HE04",
+        "CE04"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "stage": "Earth"
+    },
+    {
+      "id": "LTA-R24",
+      "lane": "human-stages",
+      "predicate": "acquires",
+      "actor": "Archai · Spirits of Personality",
+      "recipient": "The Archai themselves",
+      "result": "GA 121 places their stage of self-consciousness in the first embodiment.",
+      "locator": "§12",
+      "concepts": [
+        "archai",
+        "old-saturn"
+      ],
+      "inherited_ids": [
+        "HE07"
+      ],
+      "grade": "D-S",
+      "context": "cosmic",
+      "tradition": "steiner",
+      "stage": "Old Saturn"
+    },
+    {
+      "id": "LTA-R25",
+      "lane": "human-stages",
+      "predicate": "acquires",
+      "actor": "Archangels",
+      "recipient": "The Archangels themselves",
+      "result": "The same account places their comparable developmental threshold in the second embodiment.",
+      "locator": "§12",
+      "concepts": [
+        "archangeloi",
+        "old-sun"
+      ],
+      "inherited_ids": [
+        "HE06"
+      ],
+      "grade": "D-S",
+      "context": "cosmic",
+      "tradition": "steiner",
+      "stage": "Old Sun"
+    },
+    {
+      "id": "LTA-R26",
+      "lane": "human-stages",
+      "predicate": "acquires",
+      "actor": "Angels",
+      "recipient": "The Angels themselves",
+      "result": "The Angels reach their human stage on Old Moon. Steiner specifies a different condition of embodiment from ours.",
+      "locator": "§12",
+      "concepts": [
+        "angeloi",
+        "old-moon"
+      ],
+      "inherited_ids": [
+        "HE05"
+      ],
+      "grade": "D-S",
+      "context": "cosmic",
+      "tradition": "steiner",
+      "stage": "Old Moon"
+    },
+    {
+      "id": "LTA-R27",
+      "lane": "human-stages",
+      "predicate": "acquires",
+      "actor": "Developing humanity",
+      "recipient": "Human beings in the Earth embodiment",
+      "result": "The comparison culminates with human beings undergoing their own stage of self-consciousness.",
+      "locator": "§12",
+      "concepts": [
+        "developing-humanity",
+        "earth"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "stage": "Earth"
+    },
+    {
+      "id": "LTA-R28",
+      "lane": "cultural-scales",
+      "predicate": "guides",
+      "actor": "Archai · Spirits of the Age",
+      "recipient": "The Archangels working within an epoch",
+      "result": "Steiner describes the prevailing Spirit of the Age coordinating tasks across peoples and passing responsibility to a successor.",
+      "locator": "§16",
+      "concepts": [
+        "archai",
+        "archangeloi",
+        "earth"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "stage": "Earth"
+    },
+    {
+      "id": "LTA-R29",
+      "lane": "cultural-scales",
+      "predicate": "mediates",
+      "actor": "Archangels",
+      "recipient": "Peoples or cultural communities in the lecture’s account",
+      "result": "Archangels are associated with collective work through which broader themes of an age take distinct cultural forms.",
+      "locator": "§§16, 18",
+      "concepts": [
+        "archangeloi",
+        "developing-humanity",
+        "earth"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "stage": "Earth"
+    },
+    {
+      "id": "LTA-R30",
+      "lane": "cultural-scales",
+      "predicate": "mediates",
+      "actor": "Angels",
+      "recipient": "Individual human beings",
+      "result": "Steiner describes the Angels mediating between an Archangel’s collective work and the individual’s participation.",
+      "locator": "§18",
+      "concepts": [
+        "angeloi",
+        "archangeloi",
+        "developing-humanity"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "stage": "Earth"
+    },
+    {
+      "id": "LTA-R31",
+      "lane": "human-work",
+      "predicate": "transforms",
+      "actor": "The human I",
+      "recipient": "The individual’s astral organization",
+      "result": "Steiner treats conscious self-work as the means by which the Spirit Self gradually develops.",
+      "locator": "§20",
+      "concepts": [
+        "developing-humanity",
+        "earth"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "stage": "Earth"
+    },
+    {
+      "id": "LTA-R32",
+      "lane": "life-thread",
+      "predicate": "preserves",
+      "actor": "Angels",
+      "recipient": "The individual human being across successive lives",
+      "result": "The lecture ascribes to the Angels the preservation of continuity and memory across incarnations beyond the individual’s present awareness.",
+      "locator": "§§3–5",
+      "concepts": [
+        "angeloi",
+        "developing-humanity"
+      ],
+      "inherited_ids": [
+        "HE08"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "stage": "Earth"
+    },
+    {
+      "id": "LTA-R33",
+      "lane": "moon-formation",
+      "predicate": "forms",
+      "actor": "Archai · Spirits of Personality",
+      "recipient": "The human ancestor’s astral organization",
+      "result": "The passage attributes an increasing measure of independence to their activity in the astral body.",
+      "locator": "§54",
+      "concepts": [
+        "archai",
+        "old-moon",
+        "developing-humanity"
+      ],
+      "inherited_ids": [
+        "HE10"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "stage": "Old Moon"
+    },
+    {
+      "id": "LTA-R34",
+      "lane": "moon-formation",
+      "predicate": "sustains",
+      "actor": "Archangels · Fire Spirits",
+      "recipient": "The human ancestor’s etheric organization",
+      "result": "Steiner relates their activity to experiencing continuity of self across bodily renewals.",
+      "locator": "§54",
+      "concepts": [
+        "archangeloi",
+        "old-moon",
+        "developing-humanity"
+      ],
+      "inherited_ids": [
+        "HE09"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "stage": "Old Moon"
+    },
+    {
+      "id": "LTA-R35",
+      "lane": "moon-formation",
+      "predicate": "forms",
+      "actor": "Angels · Sons of Life",
+      "recipient": "The human ancestor’s physical organization",
+      "result": "In this account the physical form can express the developing astral organization.",
+      "locator": "§54",
+      "concepts": [
+        "angeloi",
+        "old-moon",
+        "developing-humanity"
+      ],
+      "inherited_ids": [
+        "HE11"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "stage": "Old Moon"
+    },
+    {
+      "id": "LTA-R36",
+      "lane": "solar-imagery",
+      "predicate": "gives_to",
+      "actor": "Cherubim",
+      "recipient": "Angels · Sons of Life",
+      "result": "The Angels receive imagery from the Cherubim’s perception.",
+      "locator": "§37",
+      "concepts": [
+        "cherubim",
+        "angeloi",
+        "old-sun"
+      ],
+      "inherited_ids": [
+        "HE22"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "stage": "Old Sun"
+    },
+    {
+      "id": "LTA-R37",
+      "lane": "solar-imagery",
+      "predicate": "forms",
+      "actor": "Angels · Sons of Life",
+      "recipient": "The human ancestor’s etheric organization",
+      "result": "The Angels work the received imagery into the developing life body.",
+      "locator": "§37",
+      "concepts": [
+        "angeloi",
+        "old-sun",
+        "developing-humanity"
+      ],
+      "inherited_ids": [
+        "HE22"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "stage": "Old Sun"
+    },
+    {
+      "id": "LTA-R38",
+      "lane": "early-review",
+      "predicate": "experiences",
+      "actor": "The individual after death",
+      "recipient": "Their own earthly life",
+      "result": "Steiner describes a backward re-experiencing that reaches toward the beginning of earthly life.",
+      "locator": "§§20–22",
+      "stage": "After death",
+      "concepts": [
+        "reincarnation"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R39",
+      "lane": "lunar-judgment",
+      "predicate": "mediates",
+      "actor": "Lunar beings",
+      "recipient": "The individual reliving earthly experience",
+      "result": "The backward experience is accompanied by judgments that Steiner attributes to lunar beings.",
+      "locator": "§1",
+      "stage": "Lunar retrospect",
+      "concepts": [
+        "moon",
+        "reincarnation"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R40",
+      "lane": "227-lunar-solar",
+      "predicate": "mediates",
+      "actor": "Mercury and Venus beings",
+      "recipient": "The individual in the early soul-world passage",
+      "result": "Mercury contributes a forward impulse and Venus a gathering influence within the Moon-centered passage.",
+      "locator": "§§16–19",
+      "stage": "Lunar passage",
+      "concepts": [
+        "moon",
+        "mercury",
+        "venus",
+        "reincarnation"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R41",
+      "lane": "227-lunar-solar",
+      "predicate": "transforms",
+      "actor": "The lunar and solar settings in the lecture",
+      "recipient": "The individual passing into the spiritual Sun realm",
+      "result": "The form of existence described through Moon, Mercury and Venus undergoes a further transformation.",
+      "locator": "§§24–26",
+      "stage": "Solar transition",
+      "concepts": [
+        "moon",
+        "sun",
+        "reincarnation"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "role_label": "Biographical setting"
+    },
+    {
+      "id": "LTA-R42",
+      "lane": "227-outer",
+      "predicate": "receives_the_result_of",
+      "actor": "The individual in the Mars phase",
+      "recipient": "The individual’s developing spiritual organization",
+      "result": "The lecture describes assimilation associated with Mars as it outlines a wider threefold outer sequence.",
+      "locator": "§§29–30",
+      "stage": "Mars phase",
+      "concepts": [
+        "mars",
+        "reincarnation"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R43",
+      "lane": "227-outer",
+      "predicate": "mediates",
+      "actor": "Beings associated with Jupiter and Saturn in the planetoid region",
+      "recipient": "The individual between death and rebirth",
+      "result": "The lecture describes reception through the minor planets and allows limited contact with Jupiter. It places full entry into the Jupiter and Saturn regions later.",
+      "locator": "§§29–30",
+      "stage": "Planetoid region",
+      "concepts": [
+        "planetoid-region",
+        "jupiter",
+        "saturn",
+        "reincarnation"
+      ],
+      "inherited_ids": [
+        "LT-R19"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R44",
+      "lane": "227-return",
+      "predicate": "encounters",
+      "actor": "The individual on the return journey",
+      "recipient": "Thrones, Cherubim and Seraphim",
+      "result": "Steiner places this encounter after the individual has received Saturn impulses in the region of the minor planets.",
+      "locator": "§2",
+      "stage": "Return passage",
+      "concepts": [
+        "planetoid-region",
+        "thrones",
+        "cherubim",
+        "seraphim",
+        "reincarnation"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "role_label": "Experiencing participant"
+    },
+    {
+      "id": "LTA-R45",
+      "lane": "227-outer",
+      "predicate": "becomes_effective_during",
+      "actor": "The influences received during the Mars and planetoid phases",
+      "recipient": "The individual entering a later earthly life",
+      "result": "The lecture carries the effects of what was received into rebirth and leaves their fuller description for later discussion.",
+      "locator": "§§30–31",
+      "stage": "Rebirth",
+      "concepts": [
+        "mars",
+        "planetoid-region",
+        "reincarnation"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R46",
+      "lane": "231-inner",
+      "predicate": "mediates",
+      "actor": "Lunar beings, including the primeval teachers",
+      "recipient": "The individual entering the Moon sphere",
+      "result": "The first lunar passage brings encounters shaped by the moral character of the preceding life.",
+      "locator": "§§5–8, 16",
+      "stage": "Outward Moon",
+      "concepts": [
+        "moon",
+        "reincarnation"
+      ],
+      "inherited_ids": [
+        "AJ01"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R47",
+      "lane": "231-inner",
+      "predicate": "makes_possible",
+      "actor": "The Mercury sphere and beings of the Third Hierarchy",
+      "recipient": "The individual emerging from lunar experience",
+      "result": "Understanding begins to develop for what the individual previously experienced.",
+      "locator": "§17",
+      "stage": "Outward Mercury",
+      "concepts": [
+        "mercury",
+        "archai",
+        "archangeloi",
+        "angeloi",
+        "reincarnation"
+      ],
+      "inherited_ids": [
+        "AJ02"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R48",
+      "lane": "231-inner",
+      "predicate": "transforms",
+      "actor": "Cosmic love in the Venus sphere",
+      "recipient": "The individual’s will",
+      "result": "The lecture relates the encounter to how the individual has developed the capacity for love during earthly life.",
+      "locator": "§17",
+      "stage": "Outward Venus",
+      "concepts": [
+        "venus",
+        "reincarnation"
+      ],
+      "inherited_ids": [
+        "AJ03"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R49",
+      "lane": "231-inner",
+      "predicate": "mediates",
+      "actor": "The Second Hierarchy in the Sun sphere",
+      "recipient": "The individual entering Sun existence",
+      "result": "Steiner assigns particular significance to feeling and associates this passage with wider encounters and preparation for the next life.",
+      "locator": "§§18–19",
+      "stage": "Outward Sun",
+      "concepts": [
+        "sun",
+        "exusiai",
+        "dynamis",
+        "kyriotetes",
+        "reincarnation"
+      ],
+      "inherited_ids": [
+        "AJ16",
+        "AJ18"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R50",
+      "lane": "231-outer",
+      "predicate": "experiences",
+      "actor": "The individual in the spiritual Sun sphere",
+      "recipient": "The individual’s experience of the cosmos",
+      "result": "The interaction of spiritual beings is experienced as harmony. The spiritual preparation of the future head is already under way.",
+      "locator": "§§4–7",
+      "stage": "Outward Sun",
+      "concepts": [
+        "sun",
+        "reincarnation"
+      ],
+      "inherited_ids": [
+        "AJ04"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R51",
+      "lane": "231-outer",
+      "predicate": "mediates",
+      "actor": "Beings of the Mars sphere",
+      "recipient": "The individual passing through Mars",
+      "result": "The individual comes to participate in what Steiner describes as cosmic speech.",
+      "locator": "§11",
+      "stage": "Outward Mars",
+      "concepts": [
+        "mars",
+        "reincarnation"
+      ],
+      "inherited_ids": [
+        "AJ05",
+        "LT-R20"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R52",
+      "lane": "231-outer",
+      "predicate": "mediates",
+      "actor": "Guardians of cosmic thoughts in the Jupiter sphere",
+      "recipient": "The individual passing through Jupiter",
+      "result": "The individual comes into contact with cosmic thoughts during the outward passage.",
+      "locator": "§12",
+      "stage": "Outward Jupiter",
+      "concepts": [
+        "jupiter",
+        "reincarnation"
+      ],
+      "inherited_ids": [
+        "AJ06",
+        "LT-R20"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R53",
+      "lane": "231-outer",
+      "predicate": "mediates",
+      "actor": "Beings preserving planetary memory in the Saturn sphere",
+      "recipient": "The individual passing through Saturn",
+      "result": "Planetary memory becomes part of the individual’s experience before the fixed-star phase.",
+      "locator": "§13",
+      "stage": "Outward Saturn",
+      "concepts": [
+        "saturn",
+        "reincarnation"
+      ],
+      "inherited_ids": [
+        "AJ07",
+        "LT-R20"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R54",
+      "lane": "231-outer",
+      "predicate": "forms",
+      "actor": "Spiritual influences in the fixed-star region",
+      "recipient": "The spiritual germ of the future human head",
+      "result": "Steiner places a completion of the shaping of the head germ in this phase before the return.",
+      "locator": "§14",
+      "stage": "Fixed-star region",
+      "concepts": [
+        "fixed-star-region",
+        "reincarnation"
+      ],
+      "inherited_ids": [],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R55",
+      "lane": "231-capacities",
+      "predicate": "transforms",
+      "actor": "Cosmic memory received earlier",
+      "recipient": "The developing capacity of memory",
+      "result": "On return through Saturn, Steiner describes the earlier experience becoming a germ of earthly remembering.",
+      "locator": "§15",
+      "stage": "Return through Saturn",
+      "concepts": [
+        "saturn",
+        "reincarnation"
+      ],
+      "inherited_ids": [
+        "AJ08"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "role_label": "Experience being transformed"
+    },
+    {
+      "id": "LTA-R56",
+      "lane": "231-capacities",
+      "predicate": "transforms",
+      "actor": "Cosmic thoughts encountered earlier",
+      "recipient": "The developing capacity of thinking",
+      "result": "On return through Jupiter, Steiner relates the earlier experience to the earthly capacity to form thoughts.",
+      "locator": "§15",
+      "stage": "Return through Jupiter",
+      "concepts": [
+        "jupiter",
+        "reincarnation"
+      ],
+      "inherited_ids": [
+        "AJ09"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "role_label": "Experience being transformed"
+    },
+    {
+      "id": "LTA-R57",
+      "lane": "231-capacities",
+      "predicate": "prepares",
+      "actor": "Forces encountered on the return through Mars",
+      "recipient": "The individual preparing for earthly embodiment",
+      "result": "The lecture describes spiritual germs of the larynx and lungs, along with contributions to the breast and limb organization.",
+      "locator": "§16",
+      "stage": "Return through Mars",
+      "concepts": [
+        "mars",
+        "reincarnation"
+      ],
+      "inherited_ids": [
+        "AJ10",
+        "AJ11"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
+    },
+    {
+      "id": "LTA-R58",
+      "lane": "231-near-earth",
+      "predicate": "prepares",
+      "actor": "Venus and Mercury passages on the return",
+      "recipient": "The individual preparing for earthly embodiment",
+      "result": "Steiner places the incorporation of further spiritual organ germs across these passages.",
+      "locator": "§§18, 21",
+      "stage": "Return through Venus and Mercury",
+      "concepts": [
+        "venus",
+        "mercury",
+        "reincarnation"
+      ],
+      "inherited_ids": [
+        "AJ12",
+        "AJ13"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner",
+      "role_label": "Biographical setting"
+    },
+    {
+      "id": "LTA-R59",
+      "lane": "231-near-earth",
+      "predicate": "becomes_effective_during",
+      "actor": "The individual returning through the Moon sphere",
+      "recipient": "The individual’s approach to earthly birth",
+      "result": "The account places the lunar passage alongside the preparation of the embryo and describes consciousness becoming dimmer as birth approaches.",
+      "locator": "§§22–23",
+      "stage": "Return through Moon",
+      "concepts": [
+        "moon",
+        "reincarnation"
+      ],
+      "inherited_ids": [
+        "AJ14"
+      ],
+      "grade": "D-S",
+      "context": "human",
+      "tradition": "steiner"
     }
   ],
   "layers": [
@@ -573,6 +1828,183 @@
       "traditions": [
         "steiner",
         "comparative"
+      ]
+    }
+  ],
+  "journeys": [
+    {
+      "id": "ga227",
+      "ga": "GA 227",
+      "label": "GA 227 · Penmaenmawr",
+      "title": "The GA 227 itinerary",
+      "summary": "Selected lectures from 27–31 August 1923. The 28 August lecture outlines the outer sequence and then qualifies access to Jupiter and Saturn for the present age.",
+      "comparison_steps": [
+        "outer-influences"
+      ],
+      "steps": [
+        {
+          "id": "backward-review",
+          "label": "Backward review",
+          "relations": [
+            "LTA-R38"
+          ]
+        },
+        {
+          "id": "lunar-retrospect",
+          "label": "Lunar retrospect",
+          "relations": [
+            "LTA-R39"
+          ]
+        },
+        {
+          "id": "inner-influences",
+          "label": "Mercury and Venus",
+          "relations": [
+            "LTA-R40"
+          ]
+        },
+        {
+          "id": "solar-transition",
+          "label": "Solar transition",
+          "relations": [
+            "LTA-R41"
+          ]
+        },
+        {
+          "id": "mars",
+          "label": "Mars phase",
+          "relations": [
+            "LTA-R42"
+          ]
+        },
+        {
+          "id": "outer-influences",
+          "label": "Jupiter and Saturn influences",
+          "relations": [
+            "LTA-R43"
+          ]
+        },
+        {
+          "id": "return-encounter",
+          "label": "Return encounter",
+          "relations": [
+            "LTA-R44"
+          ]
+        },
+        {
+          "id": "rebirth",
+          "label": "Rebirth",
+          "relations": [
+            "LTA-R45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ga231",
+      "ga": "GA 231",
+      "label": "GA 231 · The Hague",
+      "title": "The GA 231 itinerary",
+      "summary": "The afternoon and evening lectures of 17 November 1923. The evening lecture describes separate outward and return passages through the named outer spheres.",
+      "comparison_steps": [
+        "jupiter-outward",
+        "saturn-outward"
+      ],
+      "steps": [
+        {
+          "id": "moon-outward",
+          "label": "Moon",
+          "relations": [
+            "LTA-R46"
+          ]
+        },
+        {
+          "id": "mercury-outward",
+          "label": "Mercury",
+          "relations": [
+            "LTA-R47"
+          ]
+        },
+        {
+          "id": "venus-outward",
+          "label": "Venus",
+          "relations": [
+            "LTA-R48"
+          ]
+        },
+        {
+          "id": "sun-outward",
+          "label": "Sun",
+          "relations": [
+            "LTA-R49",
+            "LTA-R50"
+          ]
+        },
+        {
+          "id": "mars-outward",
+          "label": "Mars",
+          "relations": [
+            "LTA-R51"
+          ]
+        },
+        {
+          "id": "jupiter-outward",
+          "label": "Jupiter",
+          "relations": [
+            "LTA-R52"
+          ]
+        },
+        {
+          "id": "saturn-outward",
+          "label": "Saturn",
+          "relations": [
+            "LTA-R53"
+          ]
+        },
+        {
+          "id": "fixed-stars",
+          "label": "Fixed stars",
+          "relations": [
+            "LTA-R54"
+          ]
+        },
+        {
+          "id": "saturn-jupiter-return",
+          "label": "Saturn and Jupiter on return",
+          "relations": [
+            "LTA-R55",
+            "LTA-R56"
+          ]
+        },
+        {
+          "id": "mars-return",
+          "label": "Mars on return",
+          "relations": [
+            "LTA-R57"
+          ]
+        },
+        {
+          "id": "sun-return",
+          "label": "Sun on return",
+          "relations": [
+            "LTA-R15",
+            "LTA-R17"
+          ]
+        },
+        {
+          "id": "venus-mercury-return",
+          "label": "Venus and Mercury on return",
+          "relations": [
+            "LTA-R58"
+          ]
+        },
+        {
+          "id": "moon-return",
+          "label": "Moon and preparation for birth",
+          "relations": [
+            "LTA-R59"
+          ]
+        }
       ]
     }
   ]

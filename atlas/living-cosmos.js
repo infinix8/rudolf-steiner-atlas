@@ -34,7 +34,10 @@ const kindLabels = {
   process: 'Process', being: 'Spiritual being or figure', system: 'Bodily system',
   epoch: 'Epoch in Steiner’s account', zodiac: 'Zodiacal structure', oracle: 'Initiatory tradition',
 };
-const livingTreeConcepts = new Set(['thrones', 'cherubim', 'seraphim', 'kyriotetes', 'sun', 'heart', 'old-saturn', 'old-sun']);
+const livingTreeConcepts = new Set([
+  ...rankGroups.flatMap(([, ids]) => ids), 'sun', 'heart', 'old-saturn', 'old-sun', 'old-moon', 'earth',
+  'moon', 'mercury', 'venus', 'mars', 'jupiter', 'saturn', 'reincarnation',
+]);
 const organLabels = { brain: 'B', lungs: 'Lu', heart: 'H', liver: 'Li' };
 let graph;
 let nodes;

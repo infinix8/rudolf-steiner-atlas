@@ -64,6 +64,75 @@ try {
   await page.getByLabel('Evidence', {exact: true}).selectOption('C');
   await page.getByText('No source accounts match the current evidence filter.').waitFor();
 
+  await page.goto(root + '/atlas/agency.html');
+  await page.getByRole('link', {name: /compare the hierarchies and their human stages/i}).click();
+  await page.locator('#tree-account').getByRole('heading', {name: 'The four human stages'}).waitFor();
+  const conceptNav = page.locator('#tree-concepts');
+  for (const label of ['First Hierarchy', 'Second Hierarchy', 'Third Hierarchy']) {
+    assert.equal(await conceptNav.getByRole('heading', {name: label, exact: true}).count(), 1);
+  }
+  const stageRows = await page.locator('#tree-account .tree-step p').allTextContents();
+  assert.deepEqual(stageRows.map((row) => row.split(' · ')[0]), ['Old Saturn', 'Old Sun', 'Old Moon', 'Earth']);
+  await page.locator('#tree-account').getByRole('link', {name: /Archangeloi/}).click();
+  assert.equal(new URL(page.url()).searchParams.get('account'), 'human-stages');
+  assert.match(await page.locator('#tree-account .tree-step-selected').innerText(), /Old Sun/);
+  await page.getByRole('button', {name: 'Epoch, community and individual'}).click();
+  assert.equal(new URL(page.url()).searchParams.get('account'), 'cultural-scales');
+  await page.reload();
+  await page.locator('#tree-account').getByRole('heading', {name: 'Epoch, community and individual'}).waitFor();
+  await page.locator('#tree-account').getByRole('link', {name: 'Developing humanity', exact: true}).click();
+  await page.getByRole('button', {name: 'The work of the human I'}).click();
+  assert.match(await page.locator('#tree-account').innerText(), /conscious self-work/);
+  assert.equal(await page.locator('#tree-account').getByRole('link', {name: /Occult Science, Chapter II/}).count(), 1);
+
+  await page.goto(root + '/atlas/living-cosmos.html?view=hierarchies&node=exusiai');
+  await page.getByRole('link', {name: /Compare the source accounts/}).click();
+  await page.getByRole('heading', {name: 'Exusiai · Spirits of Form', exact: true}).waitFor();
+  await page.locator('#tree-account').getByRole('heading', {name: 'Planetary activity'}).waitFor();
+  assert.equal(await page.locator('#tree-account .tree-step').count(), 6);
+  await page.getByRole('button', {name: 'Feeling and the emergence of the I'}).click();
+  assert.match(await page.locator('#tree-account .tree-step-selected').innerText(), /consciousness soul has matured/);
+
+  await page.goto(root + '/atlas/living-cosmos.html');
+  await page.getByRole('link', {name: 'Between lives', exact: true}).click();
+  await page.getByRole('heading', {name: 'The GA 227 itinerary'}).waitFor();
+  const stages = page.getByRole('navigation', {name: 'Itinerary stages', exact: true});
+  const selectedStage = page.locator('#journey-stage');
+  assert.equal(await stages.getByRole('link').count(), 8);
+  await stages.getByRole('link', {name: 'Jupiter and Saturn influences'}).click();
+  await selectedStage.getByRole('heading', {name: 'Jupiter and Saturn influences'}).waitFor();
+  assert.match(await selectedStage.innerText(), /places full entry into the Jupiter and Saturn regions later/);
+  assert.equal(await selectedStage.getByRole('link', {name: /GA 227 · 1923-08-28/}).count(), 1);
+  await page.getByRole('link', {name: 'Compare the outer passages in GA 231'}).click();
+  await selectedStage.getByRole('heading', {name: 'Jupiter', exact: true}).waitFor();
+  assert.equal(new URL(page.url()).searchParams.get('step'), 'jupiter-outward');
+  assert.equal(await stages.getByRole('link').count(), 13);
+  assert.doesNotMatch(await selectedStage.innerText(), /planetoid|GA 227/);
+  await stages.getByRole('link', {name: 'Saturn and Jupiter on return'}).click();
+  assert.equal(await selectedStage.locator('.tree-step').count(), 2);
+  assert.match(await selectedStage.innerText(), /earthly remembering/);
+  await stages.getByRole('link', {name: 'Sun on return', exact: true}).click();
+  await selectedStage.getByRole('link', {name: 'Heart and circulation', exact: true}).click();
+  await page.locator('#tree-account').getByRole('link', {name: 'GA 231 · Sun on return', exact: true}).click();
+  await selectedStage.getByRole('heading', {name: 'Sun on return', exact: true}).waitFor();
+
+  await page.goto(root + '/');
+  await page.locator('#journeys').getByRole('link', {name: /Between lives/}).click();
+  await page.getByRole('heading', {name: 'Jupiter and Saturn between lives', exact: true}).waitFor();
+  const ga227 = page.getByRole('article', {name: 'GA 227', exact: true});
+  const ga231 = page.getByRole('article', {name: 'GA 231', exact: true});
+  assert.match(await ga227.innerText(), /reception through the minor planets/);
+  assert.equal(await ga227.getByRole('link', {name: /GA 227 · 1923-08-28/}).count(), 1);
+  assert.equal(await ga231.getByRole('heading', {name: 'Jupiter', exact: true}).count(), 1);
+  assert.equal(await ga231.getByRole('heading', {name: 'Saturn', exact: true}).count(), 1);
+  assert.equal(await ga231.getByRole('link', {name: /GA 231 · 1923-11-17/}).count(), 1);
+  assert.doesNotMatch(await ga231.innerText(), /minor planets|planetoid/);
+  await ga231.getByRole('link', {name: 'Open stage · Saturn', exact: true}).click();
+  await selectedStage.getByRole('heading', {name: 'Saturn', exact: true}).waitFor();
+  assert.equal(new URL(page.url()).searchParams.get('step'), 'saturn-outward');
+  await page.getByRole('link', {name: 'Compare accounts', exact: true}).click();
+  await page.getByRole('heading', {name: 'Jupiter and Saturn between lives', exact: true}).waitFor();
+
   const mobile = await browser.newPage({viewport: {width: 390, height: 844}, isMobile: true, hasTouch: true});
   mobile.on('pageerror', (error) => errors.push(error.message));
   await mobile.goto(root + '/atlas/living-cosmos.html?view=human&node=heart');
@@ -72,7 +141,22 @@ try {
   assert.equal(await mobile.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
   assert.equal(await mobile.locator('#tree-account').getByRole('link', {name: /GA 128/}).isVisible(), true);
   await mobile.getByRole('button', {name: 'Spiritual heart germ'}).tap();
-  assert.equal(await mobile.locator('#tree-account').getByRole('link', {name: /GA 231/}).isVisible(), true);
+  assert.equal(await mobile.locator('#tree-account').getByRole('link', {name: /GA 231 · 1923-11-17/}).isVisible(), true);
+  await mobile.goto(root + '/atlas/living-tree.html?concept=angeloi&account=life-thread#tree-detail');
+  await mobile.locator('#tree-account').getByRole('heading', {name: 'Continuity between lives'}).waitFor();
+  assert.match(await mobile.locator('#tree-account').innerText(), /distinguishes it from governing karma/);
+  assert.equal(await mobile.evaluate(() => document.activeElement.id), 'tree-detail');
+  assert.equal(await mobile.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+  await mobile.goto(root + '/atlas/living-tree.html?journey=ga231&step=moon-return#journey-stage');
+  await mobile.locator('#journey-stage').getByRole('heading', {name: 'Moon and preparation for birth'}).waitFor();
+  assert.equal(await mobile.evaluate(() => document.activeElement.id), 'journey-stage');
+  assert.equal(await mobile.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+  await mobile.getByRole('navigation', {name: 'Adjacent itinerary stages'}).getByRole('link', {name: /Previous · Venus and Mercury/}).tap();
+  await mobile.locator('#journey-stage').getByRole('heading', {name: 'Venus and Mercury on return'}).waitFor();
+  assert.match(await mobile.locator('#journey-stage').innerText(), /mentions them in reverse order in §21/);
+  await mobile.getByRole('link', {name: 'Compare accounts', exact: true}).tap();
+  await mobile.getByRole('heading', {name: 'Jupiter and Saturn between lives', exact: true}).waitFor();
+  assert.equal(await mobile.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
   assert.deepEqual(errors, []);
   console.log('Living Tree browser checks passed across desktop and mobile.');
 } finally {

@@ -1,3 +1,20 @@
+## 2026-11-29 — Compare the two Between Lives itineraries
+
+- Added a side-by-side comparison of the GA 227 and GA 231 outer passages, with source and stage links.
+- Added a homepage entry for the comparison.
+
+## 2026-11-28 — Living Tree itineraries between lives
+
+- Added two separately navigable itineraries based on the GA 227 and GA 231 lecture cycles.
+- Distinguished mediated Jupiter and Saturn influences, the outward and return passages, and source-specific formative experiences.
+- Linked each stage to its original passage and the related hierarchy, sphere, or organ.
+
+## 2026-11-28 — Living Tree hierarchy expansion
+
+- Added source accounts for all nine hierarchies and developing humanity, bringing the explorer to 18 concepts and 37 relationships.
+- Distinguished planetary activity, the four human stages, activity at three cultural scales, Old Moon formation, and continuity between lives.
+- Grouped the ranks in navigation and added shareable source-account URLs.
+
 ## 2026-11-28 — Living Tree explorer
 
 - Added the Living Tree to homepage navigation, Living Cosmos, and the Planetary Tree.

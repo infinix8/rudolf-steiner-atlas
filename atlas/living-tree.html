@@ -27,16 +27,23 @@
       <div class="hero-orb" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
     </section>
     <section class="explorer tree-explorer" id="tree-explorer" aria-label="Living Tree explorer">
-      <div class="tree-controls">
-        <div><label for="tree-layer">View</label><select id="tree-layer"></select></div>
-        <div><label for="tree-search">Find a concept or source</label><input type="search" id="tree-search" placeholder="e.g. GA 132, heart, Tiferet" autocomplete="off"></div>
-        <div><label for="tree-evidence">Evidence</label><select id="tree-evidence"><option value="">All grades</option><option value="D-S">Direct Steiner account</option><option value="S">Contextual reading</option><option value="C">Comparative reading</option></select></div>
+      <nav class="picks tree-modes" aria-label="Living Tree views">
+        <a class="pick" id="tree-concept-mode" href="?concept=thrones#tree-detail" aria-current="page">Explore concepts</a>
+        <a class="pick" id="tree-journey-mode" href="?journey=ga227#tree-journey">Between lives</a>
+      </nav>
+      <div id="tree-concept-view">
+        <div class="tree-controls">
+          <div><label for="tree-layer">View</label><select id="tree-layer"></select></div>
+          <div><label for="tree-search">Find a concept or source</label><input type="search" id="tree-search" placeholder="e.g. GA 132, heart, Tiferet" autocomplete="off"></div>
+          <div><label for="tree-evidence">Evidence</label><select id="tree-evidence"><option value="">All grades</option><option value="D-S">Direct Steiner account</option><option value="S">Contextual reading</option><option value="C">Comparative reading</option></select></div>
+        </div>
+        <p id="tree-status" class="visually-hidden" role="status"></p>
+        <div class="tree-workspace">
+          <nav aria-label="Concepts" class="panel tree-concepts" id="tree-concepts"><p>Loading concepts…</p></nav>
+          <article class="panel tree-detail" id="tree-detail" aria-label="Selected concept" tabindex="-1"></article>
+        </div>
       </div>
-      <p id="tree-status" class="visually-hidden" role="status"></p>
-      <div class="tree-workspace">
-        <nav aria-label="Concepts" class="panel tree-concepts" id="tree-concepts"><p>Loading concepts…</p></nav>
-        <article class="panel tree-detail" id="tree-detail" aria-label="Selected concept"></article>
-      </div>
+      <section id="tree-journey" aria-label="Between death and rebirth" tabindex="-1" hidden></section>
       <noscript><p>The relationship explorer uses JavaScript. Continue with the <a href="living-cosmos.html">Living Cosmos</a> or the <a href="planetary-tree.html">Planetary Tree</a>.</p></noscript>
     </section>
   </main>

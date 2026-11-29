@@ -51,6 +51,7 @@ jobs:
           mkdir -p dist/docs/research/unified-macrocosm-microcosm
           cp docs/research/unified-macrocosm-microcosm/*.{csv,md,json} dist/docs/research/unified-macrocosm-microcosm/
           python3 tools/build_unified_cosmos.py --check
+          python3 tools/validate_living_tree.py
           test -s dist/atlas/living-cosmos.html
           test -s dist/atlas/living-cosmos.js
           test -s dist/atlas/living-cosmos.css

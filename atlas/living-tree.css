@@ -26,6 +26,7 @@
 .tree-lane .hint { margin-bottom: .65rem; }
 .tree-steps { display: grid; gap: .45rem; margin: .65rem 0; padding: 0; list-style: none; }
 .tree-step { padding: .75rem; background: var(--bg); border-left: .18rem solid var(--teal); border-radius: .28rem; }
+.tree-step.tree-step-selected { border-left-color: var(--gold); background: #211e19; }
 [data-tradition="comparative"] .tree-step { border-left-color: var(--gold); }
 .tree-step dl { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.2fr); gap: .75rem; margin: 0; }
 .tree-step dt { color: var(--muted); font-size: .78rem; margin-bottom: .24rem; }
@@ -51,3 +52,27 @@
 
 .tree-question { margin-top: 1.2rem; color: var(--muted); }
 .tree-question summary { cursor: pointer; color: var(--teal); }
+.tree-modes { margin-bottom: 1rem; }
+.tree-modes [aria-current], .journey-accounts [aria-current] { border-color: var(--gold); color: var(--gold); }
+.journey-opening { margin-bottom: 1rem; }
+.journey-opening p { max-width: 72ch; }
+.journey-opening .tree-link { min-height: auto; }
+.journey-route h3, .journey-stage h3 { margin-top: 0; }
+.journey-route ol { margin: .4rem 0 0; padding-inline-start: 1.6rem; }
+.journey-route li::marker { color: var(--muted); font-size: .82rem; }
+.journey-route a { display: block; padding: .55rem .5rem; text-decoration: none; border-radius: .32rem; }
+.journey-route a[aria-current] { background: #292a24; color: var(--gold); }
+.journey-route a:hover { background: #1a2e31; }
+.journey-stage h4 { margin: 1rem 0 .45rem; font: 400 1.16rem var(--serif); }
+.journey-pager { margin-top: 1.1rem; padding-top: .85rem; border-top: 1px solid var(--line); }
+.journey-comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: start; }
+.journey-compare-card h3 { margin-top: 0; }
+.journey-compare-card h4 { margin: 1rem 0 0; font: 400 1.16rem var(--serif); }
+.journey-compare-card p { margin: .5rem 0; }
+.journey-witnesses { margin-top: .65rem; padding-top: .5rem; border-top: 1px solid var(--line); }
+.journey-comparison-question { margin: 1rem 0 0; }
+@media (max-width: 720px) {
+  .journey-comparison { grid-template-columns: minmax(0, 1fr); }
+  .journey-route ol { columns: 2; column-gap: 1.25rem; }
+  .journey-route li { break-inside: avoid; }
+}
