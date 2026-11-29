@@ -174,11 +174,32 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: Upload single combined website
+        id: pages-upload
         uses: actions/upload-pages-artifact@v4
         with:
           # A retry must not collide with an artifact from an earlier attempt.
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
           path: dist
+
+      - name: Wait for the uploaded Pages artifact to appear
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PAGES_ARTIFACT_ID: ${{ steps.pages-upload.outputs.artifact_id }}
+        run: |
+          set -euo pipefail
+          test -n "$PAGES_ARTIFACT_ID"
+          # The upload can finish before the run-artifacts endpoint sees it.
+          endpoint="repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts"
+          for attempt in {1..15}; do
+            if ids=$(gh api "$endpoint" --jq '.artifacts[] | select(.expired == false) | .id') &&
+               grep -Fxq "$PAGES_ARTIFACT_ID" <<< "$ids"; then
+              exit 0
+            fi
+            if (( attempt < 15 )); then sleep 3; fi
+          done
+          echo "::error::The uploaded Pages artifact is still missing from this run's artifact list."
+          exit 1
 
       - name: Deploy to GitHub Pages
         id: deployment
